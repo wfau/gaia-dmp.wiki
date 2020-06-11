@@ -5,24 +5,61 @@ Unless otherwise stated completing each step requires a machine readable pass/fa
 ## Milestone Jun20 - target end of June 2020
 
 ## Project planning
+
 ### Architecture design document
-- Key service definitions
+- Service definitions, outline of functionality
+
 ### Milestone documents
 - Describe 6 milestones, one for each month
 
-## Questions to solve
 ### User experience
 * Document the user experience in GAVIP as a template to work from
-* 
+* How a user gets access (entry point)
+* What resources they can book (policy)
+   * Deliverable: A wiki page to address this
+
+* Expand the user experience section in the design document
 
 ### Our own portal or all in Zeppelin ?
-- Identify all the components we will need
+- What are the +ve and -ve for each ?
+- List the components we will need to implement the user experience we want
+- How many of them could be fitted into Zeppelin ?
+- How many before the cost/benefit favours a separate site
+   - Deliverable: A wiki page to address all of the above
+
 ### Shared vs individual clusters - proposed design has both
+- I think we need to look at both.
+- Shared clusters for anon and beginners
+- Reserved clusters for large analyses
+
+### Interaction between portal and Zeppelin
+* User experience (what the users sees)
+* Technical detail (how we implement it)
+
+### Authentication
+* How do we identify who they are (name/pass | OAuth) ?
+* How do new users register ?
+   * Deliverable: wiki page describing registration and login
+* How do we propagate identity between services (tokens)
+   * Deliverable: wiki page describing token handling
+
+### Authorisation
+* What are they allowed to access (policy)
+   * Deliverable: wiki page describing initial policies
+* How do we enforce the access rules
+   * Deliverable: wiki page describing tokens and code
+
+
+
+
 ### Reservation vs queue - need to describe how the queue would work
 
 ### Roles & groups - what roles and groups do we need
 ### Single Zeppelin vs per user - is this different to #1 
 ### Separate Github project per service
+
+
+How we ensure the storage is separate - technical issue
 
 
 
