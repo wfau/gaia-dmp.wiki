@@ -9,6 +9,23 @@ Unless otherwise stated completing each step requires a machine readable pass/fa
 - Key service definitions
 ### Milestone documents
 - Describe 6 milestones, one for each month
+
+## Questions to solve
+### User experience
+* Document the user experience in GAVIP as a template to work from
+* 
+
+### Our own portal or all in Zeppelin ?
+- Identify all the components we will need
+### Shared vs individual clusters - proposed design has both
+### Reservation vs queue - need to describe how the queue would work
+
+### Roles & groups - what roles and groups do we need
+### Single Zeppelin vs per user - is this different to #1 
+### Separate Github project per service
+
+
+
 ### Example YAML|JSON object descriptions
 - YAML|JSON description of a user account
 - YAML|JSON description of resource packages [tiny|small|medium|large]
@@ -63,10 +80,4 @@ Unless otherwise stated completing each step requires a machine readable pass/fa
   * Docker
   * Webapps
 
-## Questions to solve
-- Shared vs individual clusters - proposed design has both 
-- Reservation vs queue - need to describe how the queue would work
-- Roles & groups - what roles and groups do we need
-- Single Zeppelin vs per user - is this different to #1 
-- Separate Github project per service
 
