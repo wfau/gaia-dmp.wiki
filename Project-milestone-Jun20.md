@@ -33,7 +33,7 @@ Unless otherwise stated completing each step requires a machine readable pass/fa
 ### Science examples
 - todo
 
-Technical examples
+### Technical examples
 - todo
 
 ## Project infrastructure
