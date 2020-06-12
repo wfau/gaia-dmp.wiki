@@ -136,14 +136,14 @@ Prototype gateway component from GitHub to the internal system
 * Deliverable: Working code in git to launch the 'hello world' tests from GitHub
 
 ### Terraform deployment
-* Initial experiments using StackHPC examples
+Initial experiments using StackHPC examples
 * Should we use Terraform as part of our manual deployments ?
 * Should we use Terraform as part of our automated deployments ?
 * Deliverable: Notes on how to get the examples working (issue #)
 * Deliverable: Answers to the questions (issue #)
 
 ### Autoscaling Spark/K8s/Magnum deployment 
-* Initial experiments using StackHPC examples
+Initial experiments using StackHPC examples
 * Demonstrate autoscaling in response to load.
 * Question - Do we clone the StackHPC code or do we use it as a template to roll our own ?
 * Deliverable: Notes on how to get the examples working (issue #)
@@ -156,6 +156,7 @@ What do we use to deploy our system services ?
 1. A pure Ansible deployment ?
 1. A shell scripted deployment ?
 * Deliverable: A wiki page describing the options available (issue #)
+* Deliverable: Answer to the question (issue #)
 
 ### Local Docker registry
 Automated seployment for a local Docker registry
