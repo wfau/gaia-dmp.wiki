@@ -9,7 +9,7 @@ Unless otherwise stated completing each step requires a machine readable pass/fa
 ### Architecture design document
 Service definitions, outline of functionality
 * Overview of what each service does
-* Outline of the REST interface
+* Outline of the REST interfaces
 * Deliverable: A wiki page describing the services (issue #)
 
 ### Milestone documents
