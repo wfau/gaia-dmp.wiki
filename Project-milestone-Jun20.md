@@ -129,11 +129,11 @@ Prototype of a component running inside the Cambridge cloud
 1. 'hello world' test to run a task in Spark
 1. 'hello world' test to run a task in Zeppelin
 * PASS/FAIL status reporting for each test
-* Deliverable: Prototype code in git for the 'hello world' tests
+* Deliverable: Working code in git for the 'hello world' tests
 
-* Prototype gateway component from GitHub to the internal system
-  * PASS/FAIL status reporting propagated back to GitHub
-* Deliverable: Prototype code in git to launch the 'hello world' tests from GitHub
+Prototype gateway component from GitHub to the internal system
+* PASS/FAIL status reporting propagated back to GitHub
+* Deliverable: Working code in git to launch the 'hello world' tests from GitHub
 
 ### Terraform deployment
 * Initial experiments using StackHPC examples
