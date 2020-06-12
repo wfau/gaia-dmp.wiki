@@ -158,8 +158,10 @@ What do we use to deploy our system services ?
 * Deliverable: A wiki page describing the options available (issue #)
 
 ### Local Docker registry
-Kubernetes deployment for a local Docker registry
+Automated seployment for a local Docker registry
 * Deliverable: Notes in git to deploy a local registry (issue #)
+  * Using Ansible
+  * Using Kubernetes 
 
 ### Secret stores
 Evaluate options for handling secrets between infrastructure layers
