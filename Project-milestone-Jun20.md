@@ -7,82 +7,110 @@ Unless otherwise stated completing each step requires a machine readable pass/fa
 ## Project planning
 
 ### Architecture design document
-- Service definitions, outline of functionality
+Service definitions, outline of functionality
+* Overview of what each service does
+* Outline of the REST interface
+* Deliverable: A wiki page describing the services (issue #)
 
 ### Milestone documents
-- Describe 6 milestones, one for each month
+Describe 6 milestones, one for each month
+* Deliverable: A wiki page for each milestone (issue #)
 
 ### User experience
-* Document the user experience in GAVIP as a template to work from
-* How a user gets access (entry point)
-* What resources they can book (policy)
-   * Deliverable: A wiki page to address this
+What is the minimum viable product ?
+* Deliverable: A wiki page describing the MVP (issue #)
 
-* Expand the user experience section in the design document
+Evaluate GAVIP portal https://gavip.esac.esa.int/
+* Document the user experience from login to running a notebook.
+* How does a new user get access ?
+* What resources a user can request ?
+* What happens if the resources are not available ?
+* Can we run some of our example notebooks on this platform ?
+* Deliverable: A wiki page describing the GAVIP portal (issue #)
 
-### Our own portal or all in Zeppelin ?
-- What are the +ve and -ve for each ?
-- List the components we will need to implement the user experience we want
-- How many of them could be fitted into Zeppelin ?
-- How many before the cost/benefit favours a separate site
-   - Deliverable: A wiki page to address all of the above
+Evaluate LSP (inc. DASK panel)
+* Document the user experience from login to running a notebook.
+* How does a new user get access ?
+* What resources a user can request ?
+* What happens if the resources are not available ?
+* Can we run some of our example notebooks on this platform ?
+* Deliverable: A wiki page describing the LSP user experience (issue #)
 
-### Shared vs individual clusters - proposed design has both
-- I think we need to look at both.
-- Shared clusters for anon and beginners
-- Reserved clusters for large analyses
+Expand the user experience section in the design document
+* Document the user experience from login to running a notebook.
+* How does a new user get access ?
+* What resources a user can request ?
+* What happens if the resources are not available ?
+* Deliverable: Updated section in the design document (issue #)
 
-### Interaction between portal and Zeppelin
-* User experience (what the users sees)
-* Technical detail (how we implement it)
+Describe the interaction between our portal and Zeppelin
+* Describe the user experience
+* Outline the technical details of how we implement it
+* Deliverable: A wiki page to describe the interaction (issue #)
+
+Can we use Zeppelin components without a portal ?
+* What are the +ve and -ve for each ?
+* List the components we will need to provide the user experience we want
+* How many of them are available in Zeppelin ?
+* How many of them would we need to modify or develop ourselves ?
+* How many before the cost/benefit favours a separate portal site ?
+* Deliverable: A wiki page to address this (issue #)
 
 ### Authentication
-* How do we identify who they are (name/pass | OAuth) ?
+How do we handle name/pass authentication ?
+* How do we handle name/pass authentication ?
 * How do new users register ?
-   * Deliverable: wiki page describing registration and login
-* How do we propagate identity between services (tokens)
-   * Deliverable: wiki page describing token handling
+* Deliverable: A wiki page describing name/pass login and registration (issue #)
+
+How do we handle OAuth authentication ?
+* How do we handle OAuth authentication ?
+* How do new users register ?
+* Deliverable: A wiki page describing OAuth login and registration (issue #)
+
+Can we use IRIS IAM as one of our OAuth service providers ?
+* https://indigo-iam.github.io/docs/v/current/user-guide
+* Deliverable: A wiki page looking at IRIS IAM (issue #)
+
+How do we propagate identity between services ?
+* Can we use JSON Web Tokens https://jwt.io/
+* Can we make use of the work done by Sara et al at INAF ?
+* Deliverable: A wiki page describing inter-service tokens (issue #)
 
 ### Authorisation
-* What are they allowed to access (policy)
-   * Deliverable: wiki page describing initial policies
-* How do we enforce the access rules
-   * Deliverable: wiki page describing tokens and code
+How do we declare what a user is allowed to access (policy)
+* Deliverable: A wiki page describing access policies (issue #)
 
+How do we implement the access rules (implementation)
+* Deliverable: A wiki page describing access control (issue #)
 
-
-
-### Reservation vs queue - need to describe how the queue would work
-
-### Roles & groups - what roles and groups do we need
-### Single Zeppelin vs per user - is this different to #1 
-### Separate Github project per service
-
-
-How we ensure the storage is separate - technical issue
-
-
-
-### Example YAML|JSON object descriptions
-- YAML|JSON description of a user account
-- YAML|JSON description of resource packages [tiny|small|medium|large]
-- YAML|JSON Zeppelin configuration
-- YAML|JSON Spark configuration
-- YAML|JSON description of storage resources for a user
-- YAML|JSON for a quick (tiny for a day) resource booking
-- YAML|JSON for a longer (medium for weeks) resource booking
+### Object templates
+Example YAML|JSON templates for system objects
+1. User account
+1. Resource packages [tiny|small|medium|large]
+1. Zeppelin configuration
+1. Spark configuration
+1. Storage resources for a user
+1. A quick (tiny for a day) resource booking
+1. A longer (medium for weeks) resource booking
+* Deliverable: A set of YAML|JSON templates in git (issue #)
 
 ### Data storage
-- Shared instance of Gaia DR2 (Swift S3)
-- Shared instance of Gaia DR2 (Manila CephFS)
-- Scripted process for downloading, building and publishing
+Shared instances of Gaia DR2 in csv and Parquet files
+1. Swift S3 share
+1. Manila CephFS share
+1. HDFS on Cinder volumes
+* Deliverable: A set notes describing how to replicate the datasets (issue #)
+* Deliverable: A scripted process for downloading, building and publishing the data (issue #)
 
-### Python package to access Spark REST API
-- Evaluate Apache Livy
+### Spark REST interface
+Is there a Spark REST interface ?
+Is there a Python client to the Spark REST interface ?
+* Deliverable: A wiki page describing if/how we can access the Spark REST interface  (issue #)
 
-### Auth & Auth
-- Develop targets and steps for Authentication
-- Develop targets and steps for Authorisation
+Evaluate Apache Livy https://livy.incubator.apache.org/
+* Does this help with what we need ?
+* How does this integrate with Zeppelin ?
+* Deliverable: A wiki page describing Apache Livy (issue #)
 
 ### Science examples
 - todo
@@ -93,28 +121,49 @@ How we ensure the storage is separate - technical issue
 ## Project infrastructure
 
 ### Continuous Integration
-- Prototype Cambridge internal component
-- Prototype gateway from GitHub to internal system
-- Wiki page report describing the costs, benefits and issues
+Prototypes for launching CI tests.
+* Prototype of a component running inside the Cambridge cloud
+  * 'hello world' test to create a server in Openstack
+  * PASS/FAIL status reporting 
+* Prototype gateway component from GitHub to the internal system
+  * 'hello world' test to create a server in Openstack
+  * PASS/FAIL status reporting propagated back to GitHub
+* Deliverable: Prototype code in git to launch a 'hello world' tests
 
-### Terraform prototypes and issues
-- Initial experiments using StackHPC examples
-- Wiki page report describing the costs, benefits and issues
+### Terraform deployment
+* Initial experiments using StackHPC examples
+* Should we use Terraform as part of our manual deployments ?
+* Should we use Terraform as part of our automated deployments ?
+* Deliverable: Notes on how to get the examples working (issue #)
+* Deliverable: Answers to the questions (issue #)
 
-### Scaleable Magnum K8s deployment 
-- Evaluate StackHPC deployment
-- Do we clone and edit StackHPC code or do we use it as a template
+### Autoscaling Spark/K8s/Magnum deployment 
+* Initial experiments using StackHPC examples
+* Demonstrate autoscaling in response to load.
+* Question - Do we clone the StackHPC code or do we use it as a template to roll our own ?
+* Deliverable: Notes on how to get the examples working (issue #)
+* Deliverable: Answer to the question (issue #)
 
-### K8s deployment for a local Docker registry
+### System services
+What do we use to deploy our system services ?
+1. A Kubernetes cluster ?
+1. A Terraform+Ansible deployment ?
+1. A pure Ansible deployment ?
+1. A shell scripted deployment ?
+* Deliverable: A wiki page describing the options available (issue #)
 
+### Local Docker registry
+Kubernetes deployment for a local Docker registry
+* Deliverable: Notes in git to deploy a local registry (issue #)
 
-### Secret stores and access control
-* Evaluate options for handling secrets between infrastructure layers
-  * Openstack
-  * Ansible
-  * Terraform
-  * Kubernetes
-  * Docker
-  * Webapps
+### Secret stores
+Evaluate options for handling secrets between infrastructure layers
+* Openstack
+* Ansible
+* Terraform
+* Kubernetes
+* Docker
+* Webapps
+* Deliverable: A wiki page describing the options available (issue #)
 
 
