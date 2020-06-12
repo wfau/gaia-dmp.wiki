@@ -103,9 +103,12 @@ Shared instances of Gaia DR2 in csv and Parquet files
 * Deliverable: A scripted process for downloading, building and publishing the data (issue #)
 
 ### Spark API
-Explorine Spark jobs via the Spark command line interface.
+Invoking Spark jobs via the Spark command line interface.
 * Is there a Python client for the Spark command line interface ?
-* Deliverable: A wiki page describing if/how we can access the Spark REST interface  (issue #)
+* Deliverable: A wiki page describing how we can use the Spark command line interface  (issue #)
+  * For our own development work
+  * For our own integration testing
+  * Do we allow end users to access it ?
 
 Evaluate Apache Livy https://livy.incubator.apache.org/
 * Does this help with what we need ?
