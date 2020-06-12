@@ -124,14 +124,16 @@ Evaluate Apache Livy https://livy.incubator.apache.org/
 ## Project infrastructure
 
 ### Continuous Integration
-Prototypes for launching CI tests.
-* Prototype of a component running inside the Cambridge cloud
-  * 'hello world' test to create a server in Openstack
-  * PASS/FAIL status reporting 
+Prototype of a component running inside the Cambridge cloud
+1. 'hello world' test to create a server in Openstack
+1. 'hello world' test to run a task in Spark
+1. 'hello world' test to run a task in Zeppelin
+* PASS/FAIL status reporting for each test
+* Deliverable: Prototype code in git for the 'hello world' tests
+
 * Prototype gateway component from GitHub to the internal system
-  * 'hello world' test to create a server in Openstack
   * PASS/FAIL status reporting propagated back to GitHub
-* Deliverable: Prototype code in git to launch a 'hello world' tests
+* Deliverable: Prototype code in git to launch the 'hello world' tests from GitHub
 
 ### Terraform deployment
 * Initial experiments using StackHPC examples
