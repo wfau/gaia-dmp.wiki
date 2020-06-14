@@ -70,6 +70,9 @@ How do we handle OAuth authentication ?
 Can we use IRIS IAM as one of our OAuth service providers ?
 * https://indigo-iam.github.io/docs/v/current/user-guide
 * Deliverable: A wiki page looking at IRIS IAM (issue #)
+  * https://iris-iam.stfc.ac.uk/login
+  * https://github.com/zmartzone/mod_auth_openidc
+  * https://github.com/boylesoftware/tomcat-oidcauth
 
 How do we propagate identity between services ?
 * Can we use JSON Web Tokens https://jwt.io/
