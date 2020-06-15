@@ -1,4 +1,4 @@
-# Minimum Viable Product for first release 
+# Minimum Viable Product - First Release
 
 The following describes what we define as an MVP (Minimum Viable Product) for our first release which is due in December 2020. 
 
@@ -11,11 +11,11 @@ The main purposes of defining this are that it will help us:
 Important to note: We define our MVP as a working service, that is reliable, usable, properly engineered and documented, and easy to redeploy. 
 
 ## MVP Definition:
-Our MVP is a operational, reasonably scalable and stable Spark cluster with a Zeppelin User interface connected to it, that allows users to utilize our cluster resources to access and query GAIA data. 
+Our MVP is a operational, reasonably scalable and stable Spark cluster with a Zeppelin User interface connected to it, that allows users to utilize our cluster resources to access and query GAIA data using notebooks. 
 
 
 ### Scalability:
-It will be able to support concurrent Spark jobs. It will be scale to multiple concurrent users by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe.
+It will be able to support concurrent Spark jobs. It will be scale to multiple concurrent users by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner.
 
 ### Data:
 We will be storing and providing access to GAIA EDR3 and GAIA DR2. Access to this data will be reasonably fast, dependent on the types of queries and the selection criteria.
