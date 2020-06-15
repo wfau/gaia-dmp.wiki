@@ -26,3 +26,4 @@ All features that are available via a standard Zeppelin install (latest version)
 Our service will provide a set of Python libraries that are to be determined (i.e. pandas, hdbscan, matplotlib)
 We will also be providing a set of Example Notebooks that demonstrate how to access and explore GAIA data using pyspark. 
  
+...tbc
