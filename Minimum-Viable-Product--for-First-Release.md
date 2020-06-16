@@ -14,6 +14,8 @@ Our plan for the final service ideally will be much more than what we define as 
 
 We define our MVP as a working service, that is reliable, usable, properly engineered and documented, and easy to redeploy. 
 
+***
+
 ## MVP Definition:
 Our MVP is a operational, reasonably scalable and stable Spark cluster with a Zeppelin User interface connected to it, that allows users to utilize our cluster resources to access and query GAIA data using notebooks. 
 
@@ -21,11 +23,12 @@ Our MVP is a operational, reasonably scalable and stable Spark cluster with a Ze
  
 The following describes the type of actions a user will be able to take when using our service:
 * Register
-* Log in using OAUTH or service-specific credentials
+* Log in using OAuth or service-specific credentials
 * Spawn a "base/minimal" Spark + Zeppelin service. (This will be done using a custom Service portal)
-* Book a Spark + Zeppelin service of a specific shape+size for a timeframe (using a calendar like interface)
+* Book a Spark + Zeppelin service of a specific shape/size for a timeframe (using a calendar like interface)
 * Select from existing set of example notebooks, that demonstrate how to access and explore Gaia data using PySpark 
-* Run Python / PySpark / Spark notebooks that access Gaia data and visualize results 
+* Run Python / PySpark / Spark notebooks that access, process & filter Gaia data in a distributed way
+* Visualize results using Dynamic Tables & Plots 
 * Download query data (csv, ..)
 
 
@@ -41,10 +44,10 @@ The following describes the type of actions a user will be able to take when usi
 Here we expand on some of the non-functional requirements for our MVP such as storage, performance and scalability:
 
 ### Persistent Storage:
-User Notebooks will be stored permanently (unless deleted) in a persistent data store to be determined. Intermediate data that is produced when running individual cells in Zeppelin will be temporarily stored for a given amount of time. When cleared, the service will clear and reset the notebook status so that we avoid any issues with missing intermediate Spark/Zeppelin data. 
+User Notebooks will be stored permanently (unless deleted) in a persistent data store to be determined. User accounts will be assigned a quota for persistent storage that cannot be exceeded. Intermediate data that is produced when running individual cells in Zeppelin will be temporarily stored for a given amount of time. When cleared, the service will clear and reset the notebook status so that we avoid any issues with missing intermediate Spark/Zeppelin data. 
 
 ### Scalability:
-It will be able to support concurrent Spark jobs from multiple users by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner.
+It will be able to support concurrent Spark jobs from multiple users (tbd.. 10?) by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner. As the volume of Science data, as well potentially the number of users is expected to grow, we should build the system in a way that scales horizontally by adding worker nodes as much as possible.
 
 ### Performance
 The performance of our service will depend on each particular Spark job, but we will define a set of example notebooks as benchmark tests, with maximum runtime values for each, and will expect the production service to run all queries below this max value, regardless of the number of concurrent users.
@@ -53,7 +56,25 @@ The performance of our service will depend on each particular Spark job, but we 
 ### Data:
 We will be storing and providing access to GAIA EDR3 and GAIA DR2. Access to this data will be reasonably fast, dependent on the types of queries and the selection criteria.
 
+***
 
-### 
+## Features & Targets not included in our MVP
+* Github Integration (Import from/Export to/Notebook version control)
+* Scripted Access to Cluster
+* Others..
 
-...tbc
+## Tasks not covered in MVP
+
+In this page we do not cover the set of tasks and deliverables that describe how we build and deploy this service. Our current project plan is to build a easily deployable and configurable service, that is deployed on Openstack & Kuberenetes using scripts and configuration files, as well as an continuous integration system that runs our benchmark queries in an automated way. These tasks may be required for us to achieve our MVP goals like scalability & performance, but are not part of our definition of the MVP. They define how we achieve it, but not what we will produce. It is still important however that we decide which of these are part of the critical path that will lead to our MVP, and that we complete them in the right order.
+
+## Questions to be decided
+
+As this is a first draft of an MVP, some of the above may be subject to discussion and features mentioned may be non-critical. Some questions that we need to think about:
+
+Can we have a working service that meets our target goals without:
+* Guarantee of availability of resources ?
+* Allowing any registered user to spawn a Notebook and run Spark jobs without reserving ahead of time ?
+* A Reservation System ?
+* OAuth integration ?
+* Guarantee of performance (i.e. example jobs may run longer than our expected max) ? 
+* Allowing automatic registration and access (i.e. we manually create accounts)
