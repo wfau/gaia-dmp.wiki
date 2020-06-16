@@ -22,7 +22,7 @@ Our MVP is a operational, reasonably scalable and stable Spark cluster with a Ze
 ### User Interface Features:
  
 The following describes the type of actions a user will be able to take when using our service:
-* Register
+* Register to gain access
 * Log in using OAuth or service-specific credentials
 * Spawn a "base/minimal" Spark + Zeppelin service. (This will be done using a custom Service portal)
 * Book a Spark + Zeppelin service of a specific shape/size for a timeframe (using a calendar like interface)
@@ -38,7 +38,7 @@ The following describes the type of actions a user will be able to take when usi
 * Base image will be available to all users without booking. Available != Guaranteed.
 * If there are no resources available, notification will be shown to user to let them know that "You are currently Queue position: 15", or alternatively simply a friendly message saying that there are no available resources.
 * Reserved services are guaranteed for the given timeframe. (With exceptions of service failure, which should happen gracefully)
-
+* Users can move data from intermediate to persistent storage.
 
 
 Here we expand on some of the non-functional requirements for our MVP such as storage, performance and scalability:
