@@ -36,14 +36,24 @@ The following describes the type of actions a user will be able to take when usi
 * If there are no resources available, notification will be shown to user to let them know that "You are currently Queue position: 15", or alternatively simply a friendly message saying that there are no available resources.
 * Reserved services are guaranteed for the given timeframe. (With exceptions of service failure, which should happen gracefully)
 
+
+
+Here we expand on some of the non-functional requirements for our MVP such as storage, performance and scalability:
+
+### Persistent Storage:
+User Notebooks will be stored permanently (unless deleted) in a persistent data store to be determined. Intermediate data that is produced when running individual cells in Zeppelin will be temporarily stored for a given amount of time. When cleared, the service will clear and reset the notebook status so that we avoid any issues with missing intermediate Spark/Zeppelin data. 
+
 ### Scalability:
-It will be able to support concurrent Spark jobs. It will be scale to multiple concurrent users by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner.
+It will be able to support concurrent Spark jobs from multiple users by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner.
 
 ### Performance
 The performance of our service will depend on each particular Spark job, but we will define a set of example notebooks as benchmark tests, with maximum runtime values for each, and will expect the production service to run all queries below this max value, regardless of the number of concurrent users.
 
+
 ### Data:
 We will be storing and providing access to GAIA EDR3 and GAIA DR2. Access to this data will be reasonably fast, dependent on the types of queries and the selection criteria.
 
+
+### 
 
 ...tbc
