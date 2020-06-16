@@ -80,3 +80,13 @@ Can we have a working service that meets our target goals without:
 * OAuth integration ?
 * Guarantee of performance (i.e. example jobs may run longer than our expected max) ? 
 * Allowing automatic registration and access (i.e. we manually create accounts) ?
+
+What would meet our user's expectations in terms of:
+* Performance. (e.g. A Spark job that filters DR2 on a set of params and returns 20million rows should return within 5 minutes)
+* How our service behaves with incorrect Spark usage? (e.g. Trying to fetch all DR2 into driver node)
+* How difficult it is to start creating jobs immediately? 
+* How quickly after they log in, should we have a cluster available ?
+* How long would they be willing to wait for results of a job?
+* Would they be expecting us to support the Scala spark version as much as Pyspark (i.e. installing supporting libs)
+* How much data they want to store?
+* How and in what formats they would like to be able to download data ?
