@@ -1,4 +1,4 @@
-# Minimum Viable Product - First Release
+# Minimum Viable Product - First Release (December 2020)
 
 The following describes what we define as an MVP (Minimum Viable Product) for our first release which is due in December 2020. 
 
