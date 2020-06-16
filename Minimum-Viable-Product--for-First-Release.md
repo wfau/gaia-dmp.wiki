@@ -43,10 +43,10 @@ The following describes the type of actions a user will be able to take when usi
 
 Here we expand on some of the non-functional requirements for our MVP such as storage, performance and scalability:
 
-### Persistent Storage:
+### Persistent Storage
 User Notebooks will be stored permanently (unless deleted) in a persistent data store to be determined. User accounts will be assigned a quota for persistent storage that cannot be exceeded. Intermediate data that is produced when running individual cells in Zeppelin will be temporarily stored for a given amount of time. When cleared, the service will clear and reset the notebook status so that we avoid any issues with missing intermediate Spark/Zeppelin data. 
 
-### Scalability:
+### Scalability
 It will be able to support concurrent Spark jobs from multiple users (tbd.. 10?) by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner. As the volume of Science data, as well potentially the number of users is expected to grow, we should build the system in a way that scales horizontally by adding worker nodes as much as possible.
 
 ### Performance
@@ -61,6 +61,8 @@ We will be storing and providing access to GAIA EDR3 and GAIA DR2. Access to thi
 ## Features & Targets not included in our MVP
 * Github Integration (Import from/Export to/Notebook version control)
 * Scripted Access to Cluster
+* Groups & Sharing
+* Full Optimization & Optimal Performance. (We can still have an MVP without finding the optimal performance settings for our cluster setup)
 * Others..
 
 ## Tasks not covered in MVP
