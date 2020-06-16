@@ -5,7 +5,7 @@ The following describes what we define as an MVP (Minimum Viable Product) for ou
 The main purposes of defining this are that it will help us:
 * Ensure that we deliver a working service by the set deadline
 * Minimize distractions that may move critical tasks to later dates
-* Deliver our service early, so that it can be exercised by our test users, so that we discover possible usability issues. Early beta-testing feedback may alter further tasks and goals.
+* Deliver our service early, so that it can be exercised by our test users, and we may discover possible usability issues. Early beta-testing feedback may alter further tasks and goals.
 * Decide on a critical path, meaning a set of tasks that will lead to our MVP. Anything not on our critical path can still be a target that we want to achieve, but can be considered an enhancement to the MVP, rather than a task that is required for us to deliver the basic working service.
 
 Important to note: We define our MVP as a working service, that is reliable, usable, properly engineered and documented, and easy to redeploy. 
@@ -17,9 +17,11 @@ Our MVP is a operational, reasonably scalable and stable Spark cluster with a Ze
 ### Scalability:
 It will be able to support concurrent Spark jobs. It will be scale to multiple concurrent users by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner.
 
+### Performance
+The performance of our service will depend on each particular Spark job, but we will define a set of example notebooks as benchmark tests, with maximum runtime values for each, and will expect the production service to run all queries below this max value, regardless of the number of concurrent users.
+
 ### Data:
 We will be storing and providing access to GAIA EDR3 and GAIA DR2. Access to this data will be reasonably fast, dependent on the types of queries and the selection criteria.
-
 
 ### User Interface Features:
 All features that are available via a standard Zeppelin install (latest version). 
