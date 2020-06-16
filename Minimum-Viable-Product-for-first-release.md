@@ -8,6 +8,10 @@ The main purposes of defining this are that it will help us:
 * Deliver our service early, so that it can be exercised by our test users, and we may discover possible usability issues. Early beta-testing feedback may alter further tasks and goals.
 * Decide on a critical path, meaning a set of tasks that will lead to our MVP. Anything not on our critical path can still be a target that we want to achieve, but can be considered an enhancement to the MVP, rather than a task that is required for us to deliver the basic working service.
 
+By defining an MVP for our service, we need to make sure we separate what we "want" and what we "need" it do be able to do. 
+Our plan for the final service ideally will be much more than what we define as minimal, but the path to get there will start with working on building the minimal, and then iteratively adding functionality and features, both user-facing and service supporting ones. 
+
+
 Important to note: We define our MVP as a working service, that is reliable, usable, properly engineered and documented, and easy to redeploy. 
 
 ## MVP Definition:
