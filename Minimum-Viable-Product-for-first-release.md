@@ -28,8 +28,23 @@ The performance of our service will depend on each particular Spark job, but we 
 We will be storing and providing access to GAIA EDR3 and GAIA DR2. Access to this data will be reasonably fast, dependent on the types of queries and the selection criteria.
 
 ### User Interface Features:
-All features that are available via a standard Zeppelin install (latest version). 
-Our service will provide a set of Python libraries that are to be determined (i.e. pandas, hdbscan, matplotlib)
-We will also be providing a set of Example Notebooks that demonstrate how to access and explore GAIA data using pyspark. 
+
  
+The following describes the type of actions a user will be able to take when using our service:
+* Register
+* Log in using OAUTH or service-specific credentials
+* Spawn a "base/minimal" Spark + Zeppelin service
+* Book a Spark + Zeppelin service of a specific shape+size for a timeframe (using a calendar like interface)
+* Select from existing set of example notebooks, that demonstrate how to access and explore Gaia data using PySpark 
+* Run Python / PySpark / Spark notebooks that access Gaia data and visualize results 
+* Download query data (csv, ..)
+
+
+**Non-Functional Features**
+* All standard features that you get with a Zeppelin install (latest version) will be available:
+* Our service will provide a set of Python libraries that are to be determined (i.e. pandas, hdbscan, matplotlib)
+* Base image will be available to all users without booking. Available != Guaranteed.
+* If there are no resources available, notification will be shown to user to let them know that "You are currently Queue position: 15", or alternatively simply a friendly message saying that there are no available resources.
+* 
+
 ...tbc
