@@ -67,7 +67,7 @@ We will be storing and providing access to GAIA EDR3 and GAIA DR2. Access to thi
 
 ## Tasks not covered in MVP
 
-In this page we do not cover the set of tasks and deliverables that describe how we build and deploy this service. Our current project plan is to build a easily deployable and configurable service, that is deployed on Openstack & Kuberenetes using scripts and configuration files, as well as an continuous integration system that runs our benchmark queries in an automated way. These tasks may be required for us to achieve our MVP goals like scalability & performance, but are not part of our definition of the MVP. They define how we achieve it, but not what we will produce. It is still important however that we decide which of these are part of the critical path that will lead to our MVP, and that we complete them in the right order.
+In this page we do not cover the set of tasks and deliverables that describe how we build and deploy this service. For example, our current project plan is to build a easily deployable and configurable service, that is deployed on Openstack & Kuberenetes using scripts and configuration files, as well as an continuous integration system that runs our benchmark queries in an automated way. These tasks may be required for us to achieve our MVP goals like scalability & performance, but are not part of our definition of the MVP. They define how we achieve it, but not what we will produce. It is still important however that we decide which of these are part of the critical path that will lead to our MVP, and that we complete them in the right order.
 
 ## Questions to be decided
 
@@ -79,4 +79,4 @@ Can we have a working service that meets our target goals without:
 * A Reservation System ?
 * OAuth integration ?
 * Guarantee of performance (i.e. example jobs may run longer than our expected max) ? 
-* Allowing automatic registration and access (i.e. we manually create accounts)
+* Allowing automatic registration and access (i.e. we manually create accounts) ?
