@@ -14,9 +14,14 @@ Pages from the internets that might be useful.
 * [Kubernetes sealed secrets](https://medium.com/better-programming/encrypting-kubernetes-secrets-with-sealed-secrets-fe363149a211)
   * zrq - might be useful
 
+* [Kubernetes on autopilot](https://www.kubermatic.com/)
+  * zrq - don't know yet
 
 ## Astronomy
 * [Accelerating astronomical discoveries with Apache Spark](https://databricks.com/session_eu19/accelerating-astronomical-discoveries-with-apache-spark)
+  * zrq - can we use these as examples ?
+
 * [Analyzing astronomical data with Apache Spark](https://indico.cern.ch/event/735616/contributions/3033957/attachments/1687000/2713145/spark_at_lal.pdf)
+  * zrq - can we use these as examples ?
 
 
