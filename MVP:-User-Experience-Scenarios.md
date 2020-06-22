@@ -12,7 +12,9 @@ In our current prototype the user logs in to Zeppelin, so usernames & passwords 
 The following describes some of the possible paths for authentication:
 
 ### Manual username & pass
- 
+
+User requests access via email. We manually create the account and send the user the login credentials. User can then use credentials to login using a login form.
+
 Development Cost:
    * Username and password storage (Configuration or Database)
    * Web service & UI form to handle login
@@ -29,6 +31,8 @@ Benefits:
 
 
 ### Automated Username & Pass 
+
+User can request access using a registration form. Once registered we either manually authorize the account, or automatically. Once authorized user is notified, and can use the credentials they set to login from our login page.
 
 Development Cost:
    * Database of users
@@ -47,6 +51,9 @@ Benefits:
 
 
 ### Automated Username/Pass & OAuth
+
+Same process as the automated login described above, but additionally, user can login with OAuth from existing services and social media websites (Gmail, Github Facebook) or institution auth services (EGI-Checking/IAM) without entering a username + password in our service. 
+
 
 Development Cost: 
   * All of the above 
