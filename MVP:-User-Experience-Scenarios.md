@@ -11,12 +11,12 @@ In our current prototype the user logs in to Zeppelin, so usernames & passwords 
 
 The following describes some of the possible paths for authentication:
 
-### Manual Username & Pass
+### Manual username & pass
  
 Development Cost:
-   * Username and Password storage (Configuration or Database)
-   * Web Service & UI form to handle Login
-   * Propagate Access Token from portal to Zeppelin
+   * Username and password storage (Configuration or Database)
+   * Web service & UI form to handle login
+   * Propagate access token from portal to Zeppelin
 
 Threats:
    * Manual management of users. We need to manually add username & passwords in a configuration file or database.
@@ -32,13 +32,13 @@ Benefits:
 
 Development Cost:
    * Database of users
-   * Web Service and UI form to handle Login
+   * Web Service and UI form to handle login
    * Registration Web service & UI
    * Automated emails for registration
-   * Propagate Access Token from portal to Zeppelin
+   * Propagate access token from portal to Zeppelin
 
 Threats:
-   * Additional Development Effort
+   * Additional development effort
    * We still may need manual effort authorizing users
 
 Benefits:
@@ -50,8 +50,8 @@ Benefits:
 
 Development Cost: 
   * All of the above 
-  * OAuth Service 
-  * Connect OAuth account to user account stored in our Database (?)
+  * OAuth service 
+  * Connect OAuth account to user account stored in our database (?)
 
 Threats:
   * We haven't created an OAuth login system before, unknown cost of development effort 
