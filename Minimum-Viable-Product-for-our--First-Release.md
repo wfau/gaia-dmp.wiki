@@ -75,18 +75,44 @@ As this is a first draft of an MVP, some of the above may be subject to discussi
 
 Can we have a working service that meets our target goals without:
 * Guarantee of availability of resources ?
+**We can have a working service without guaranteed availability**
 * Allowing any registered user to spawn a Notebook and run Spark jobs without reserving ahead of time ?
+**No we cant have a working service without that**
 * A Reservation System ?
-* OAuth integration ?
-* Guarantee of performance (i.e. example jobs may run longer than our expected max) ? 
+**To be determined. Not required if we can provide an alternative way of queueing jobs, and having this information fed back to the user. We may still build it in our system early on as a prototype to evaluate**
+* OAuth integration ? **Not required for MVP, we still want it ideally if all goes well and MVP is finished early.**
+* Guarantee of performance (i.e. example jobs may run longer than our expected max) ? **No Guarantee** 
 * Allowing automatic registration and access (i.e. we manually create accounts) ?
+**Manually setting up accounts would be sufficient**
 
 What would meet our user's expectations in terms of:
-* Performance. (e.g. A Spark job that filters DR2 on a set of params and returns 20million rows should return within 5 minutes)
+* Performance. (e.g. A Spark job that filters DR2 on a set of params and returns 20million rows should return within 5 minutes) **No performance targets will be set**
 * How our service behaves with incorrect Spark usage? (e.g. Trying to fetch all DR2 into driver node)
-* How difficult it is to start creating jobs immediately? 
-* How quickly after they log in, should we have a cluster available ?
-* How long would they be willing to wait for results of a job?
+**System should be as fault-tolerant as possible, incorrect spark usage from one job shouldn't bring down whole system**
+* How difficult it is to start creating jobs immediately? **It should be possible to immediately start creating jobs for registered users** 
+* How quickly after they log in, should we have a cluster available ? **Immediately**
+* How long would they be willing to wait for results of a job? **Overnight is a reasonable wait**
 * Would they be expecting us to support the Scala spark version as much as Pyspark (i.e. installing supporting libs)
-* How much data they want to store?
-* How and in what formats they would like to be able to download data ?
+**PySpark is all we are promising for an MVP**
+* How much data they want to store? **10 Gb? Needs to be further discussed**
+* How and in what formats they would like to be able to download data?
+**Some method of getting data off the system is required, but format not as important**
+
+## Update:
+After a meeting on the 19th of June, here are some updates & answers to the above questions based on our discussions:
+
+* We will not provide access to anonymous ussers.
+* We need levels (once you registered you are level 0, power users get higher account level)
+* We can have a working system without Reservation System
+* Once we have multiple users, something like a queuing system or reservation system.
+* We need to define a minimum set of libraries and their versions our MVP
+* If we can, a user friendly way of showing that your job is in a queue would be sufficient
+* If a new user is just just getting familiar with the system, they will be willing to wait (even overnight) as long as they can see that their job is in a queue.
+* Running a job and having it wait with a running status for X+ hours (X~=5)  without feedback would not be sufficient. If the feedback is that your job is in a queue, then it would be ok
+* Fuctionality > immediacy
+* They might want to extract up to 100 GB or more off the system
+* We should provide 10 GB at a minimum per user for scratch space
+* Communal scratch space that is cleared should be fine for MVP
+* Look at Gavip for anonymous vs level 1 accounts
+* Some method of getting data off the system is required
+ 
