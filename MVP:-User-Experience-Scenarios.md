@@ -167,25 +167,25 @@ Development Costs:
  * Synchronise the accounts on all of the compute and storage nodes
  * Prevent people from over writing each others files.
  * Service to create, or assign a previously created cluster to a user
- * Queueing Service for creating clusters
- * Database or other Data store for queue and dynamic cluster information 
+ * Queueing service for creating clusters
+ * Database or other data store for queue and dynamic cluster information 
  * Notification service
  * Service to clear up idle clusters
  * Clusters need to be deployable from a given configuration where we specify shape/size/other metadata (RAM, Cores, 3d party Libraries, other)
- * Additional Development effort not listed
+ * Additional development effort not listed
 
 
 Threat:
- * Management and Development Effort building services to automatically handle creating new clusters based on demand, clearing idle clusters
- * Management and Development effort handling queue of users
- * Managing Quotas and Max lifetime of clusters 
+ * Management and development effort building services to automatically handle creating new clusters based on demand, clearing idle clusters
+ * Management and development effort handling queue of users
+ * Managing quotas and maximum lifetime of clusters 
  * If we can't create the clusters beforehand, there may be delay (minutes) while cluster is created
- * Overall Complexity
+ * Overall complexity
 
 Benefits:
  * (Potentially) better user experience. Users have immediate access to clusters of different sizes without having to reserve at a specific time.
 
-Development Effort may be a benefit or a threat, still an unknown.
+Development effort may be a benefit or a threat, still an unknown.
 
 
 ***
@@ -205,4 +205,5 @@ There will be some common infrastructure components between the different paths 
 For the different usage scenarios,if we define what is part of the MVP path, we need to implement all relevant tasks first, and then iteratively add features to that. This requires us to develop the first version in a way that doesn't block the other features of our target platform to be added.
 We may also decide to prototype different options, if there are usage scenarios that we are not yet sure of, and would like to see in practice to help refine our MVP.
 
+Note: For the development costs, not all required development tasks are listed, because this would grow the page quite a bit, and because some of them are still unknown.
 
