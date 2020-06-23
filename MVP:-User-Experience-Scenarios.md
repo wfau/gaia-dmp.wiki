@@ -104,6 +104,7 @@ Benefits:
  * Suitable for a long-running job (several days)
  * Addresses the problem of multiple concurrent users using up all the available resources at a given time, meaning any new jobs have to wait for all others to complete
   (i.e. simple jobs can take several hours)
+ * Better suited for a use-case of a long-running job (several days)
 
 
 ### Registration system for resources & immediate access
