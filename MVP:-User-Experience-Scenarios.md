@@ -159,7 +159,10 @@ Benefits:
 
 ### Individual (Dynamically Reserved) platforms with a queue
 
-In this usage scenario, once logged in a user will be able to immediately create a cluster of a given size, assuming there are currently resources available. This process will either take a few minutes to complete of we have to create the cluster at that moment, or it will be immediate if we create them before they are needed.
+In this usage scenario, once logged in a user will be able to immediately create a cluster of a given size, assuming there are currently resources available. This is similar to the calendar based system, only it is a first-come-first-serve scenario, where users are able to get immediate access to a cluster, if one is available.
+
+This process will either take a few minutes to complete of we have to create the cluster at that moment, or it will be immediate if we create them before they are needed.
+
 If the resources are all currently used, the user will be shown an appropriate message stating that there are currently no available resources. Potentially, we can  build a custom queue for users, so that the user is then shown a message like: "You are in position 1 of the queue.". Once resources are freed by another user, the next person in a queue will be allowed to create a cluster. 
 
 Development Costs:
@@ -185,10 +188,13 @@ Threat:
 Benefits:
  * (Potentially) better user experience. Users have immediate access to clusters of different sizes without having to reserve at a specific time.
 
+
 Development effort may be a benefit or a threat, still an unknown.
 
 
 ***
+The choice of the above paths for an MVP would depend on a few things, how many users are we expecting? 
+How many concurrent users are we expected to support? Do we guarantee immediate availability? Do we guarantee availability at a certain date & time? Do we provide preferential treatment to power users? What can we build by December?
 
 
 Once in the Zeppelin environment there will be a number of example notebooks that demonstrate how to use Pyspark to access Gaia data, and get familiar with our system.
