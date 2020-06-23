@@ -98,13 +98,13 @@ Example YAML|JSON templates for system objects
 
 ### Data storage
 Shared instances of Gaia DR2 in csv and Parquet files
-1. Swift S3 share (issue [#137](../issues/137))
-1. Manila CephFS share (issue [#136](../issues/136))
-1. HDFS on Cinder volumes (issue [#62](../issues/62))
-1. NFS on Cinder volumes (issue [#62](../issues/62))
-* Deliverable: A set notes describing how to create the datasets (issue #)
-* Deliverable: A set of performance tests for different file systems (issue [#138](../issues/138))
-* Deliverable: Automated process for downloading, building and publishing the data (issue [#n](../issues/n))
+1. Swift S3 share. (issue [#137](../issues/137))
+1. Manila CephFS share. (issue [#136](../issues/136))
+1. HDFS on Cinder volumes. (issue [#62](../issues/62))
+1. NFS on Cinder volumes. (issue [#62](../issues/62))
+* Deliverable: A single set of notes describing how to create the different datasets. (issue [#n](../issues/n))
+* Deliverable: A set of performance tests for different file systems. (issue [#138](../issues/138))
+* Deliverable: Automated process for downloading, building and publishing the data. (issue [#n](../issues/n))
 
 ### Spark API
 Invoking Spark jobs via the Spark command line interface.
