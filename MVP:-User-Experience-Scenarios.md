@@ -4,7 +4,7 @@ The goal of this page, is to provide different possible paths with the cost in d
 
 The first time a user arrives at the site they will reach a landing page, with some general information on the platform, including information on how to gain access to our system, as well as options to either login, or register.
 
-Login will be done via either a username & password form, and/or using OAuth with federated authentication from any of the generally used tools and social media sites (Gmail, Github, Facebook..). Potentially with the OAuth route we can provide authentication via EGI-Check in or IAM (Institure Federated Auth).
+Login will be done via username & password form, and/or using OAuth with federated authentication from any of the generally used tools and social media sites (Gmail, Github, Facebook..). Potentially with the OAuth route we can provide authentication via EGI-Check in or IAM (Institure Federated Auth).
 In our current prototype the user logs in to Zeppelin, so usernames & passwords are created in a Zeppelin Configuration. The proposal here is separate the authentication process from Zeppelin, so that it is built and managed by us. 
 
 ***
