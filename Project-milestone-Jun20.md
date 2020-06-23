@@ -10,15 +10,15 @@ Unless otherwise stated completing each step requires a machine readable pass/fa
 Service definitions, outline of functionality
 * Overview of what each service does
 * Outline of the REST interfaces
-* Deliverable: A wiki page describing the services (issue #)
+* Deliverable: A wiki page describing the services (issue [#129](../issues/129))
 
 ### Milestone documents
 Describe 6 milestones, one for each month
-* Deliverable: A wiki page for each milestone (issue #)
+* Deliverable: A wiki page for each milestone (issue [#132](../issues/132))
 
 ### User experience
 What is the minimum viable product ?
-* Deliverable: A wiki page describing the MVP (issue #)
+* Deliverable: A wiki page describing the MVP (issue [#130](../issues/130))
 
 Evaluate GAVIP portal https://gavip.esac.esa.int/
 * Document the user experience from login to running a notebook.
@@ -26,7 +26,7 @@ Evaluate GAVIP portal https://gavip.esac.esa.int/
 * What resources a user can request ?
 * What happens if the resources are not available ?
 * Can we run some of our example notebooks on this platform ?
-* Deliverable: A wiki page describing the GAVIP portal (issue #)
+* Deliverable: A wiki page describing the GAVIP portal (issue [#135](../issues/135))
 
 Evaluate LSP (inc. DASK panel)
 * Document the user experience from login to running a notebook.
@@ -34,19 +34,19 @@ Evaluate LSP (inc. DASK panel)
 * What resources a user can request ?
 * What happens if the resources are not available ?
 * Can we run some of our example notebooks on this platform ?
-* Deliverable: A wiki page describing the LSP user experience (issue #)
+* Deliverable: A wiki page describing the LSP user experience (issue [#131](../issues/131))
 
 Expand the user experience section in the design document
 * Document the user experience from login to running a notebook.
 * How does a new user get access ?
 * What resources a user can request ?
 * What happens if the resources are not available ?
-* Deliverable: Updated section in the design document (issue #)
+* Deliverable: Updated section in the design document (issue [#1](../issues/1))
 
 Describe the interaction between our portal and Zeppelin
 * Describe the user experience
 * Outline the technical details of how we implement it
-* Deliverable: A wiki page to describe the interaction (issue #)
+* Deliverable: A wiki page to describe the interaction (issue [#1](../issues/1))
 
 Can we use Zeppelin components without a portal ?
 * What are the +ve and -ve for each ?
@@ -99,10 +99,12 @@ Example YAML|JSON templates for system objects
 
 ### Data storage
 Shared instances of Gaia DR2 in csv and Parquet files
-1. Swift S3 share
-1. Manila CephFS share
-1. HDFS on Cinder volumes
-* Deliverable: A set notes describing how to replicate the datasets (issue #)
+1. Swift S3 share (issue [#137](../issues/137))
+1. Manila CephFS share (issue [#136](../issues/136))
+1. HDFS on Cinder volumes (issue [#62](../issues/62))
+1. NFS on Cinder volumes (issue [#62](../issues/62))
+* Deliverable: A set notes describing how to create the datasets (issue #)
+* Deliverable: A set of performance tests for different file systems (issue [#138](../issues/138))
 * Deliverable: A scripted process for downloading, building and publishing the data (issue #)
 
 ### Spark API
@@ -112,6 +114,7 @@ Invoking Spark jobs via the Spark command line interface.
   * For our own development work
   * For our own integration testing
   * Do we allow end users to access it ?
+    * Probably not in this version
 
 Evaluate Apache Livy https://livy.incubator.apache.org/
 * Does this help with what we need ?
@@ -137,18 +140,21 @@ Prototype of a component running inside the Cambridge cloud
 Prototype gateway component from GitHub to the internal system
 * PASS/FAIL status reporting propagated back to GitHub
 * Deliverable: Working code in git to launch the 'hello world' tests from GitHub
+* Deliverable: Wiki page discussing the security issues when triggered by a pull request.
 
 ### Terraform deployment
 Initial experiments using StackHPC examples
 * Should we use Terraform as part of our manual deployments ?
+  * Probably not, issues with shared state
 * Should we use Terraform as part of our automated deployments ?
-* Deliverable: Notes on how to get the examples working (issue #)
+  * Probably not, issues with shared state
+* Deliverable: Notes on how to get the examples working (issue [#58](../issues/58))
 
 ### Autoscaling Spark/K8s/Magnum deployment 
 Initial experiments using StackHPC examples
 * Demonstrate autoscaling in response to load.
 * Question - Do we clone the StackHPC code or do we use it as a template to roll our own ?
-* Deliverable: Notes on how to get the examples working (issue #)
+* Deliverable: Notes on how to get the examples working (issue [#58](../issues/58))
 
 ### System services
 What do we use to deploy our system services ?
