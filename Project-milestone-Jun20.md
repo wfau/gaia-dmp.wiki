@@ -1,7 +1,6 @@
 This plan refers to the proposed architecture described in this [GoogleDoc](https://docs.google.com/document/d/1D6ntim-iOWe6OvPwWSQhFqiwF7vnAdIO30pxG4BfZZ4/)
 
-Unless otherwise stated completing each step requires a machine readable pass/fail test to verify it works. Unit tests are developed alongside the code, using an appropriate code coverage tool. (*) _Both of these targets are moot until we have the infrastructure to implement them._
-
+Unless otherwise stated completing each step requires a machine readable pass/fail test to verify it works.
 ## Milestone Jun20 - target end of June 2020
 
 ## Project planning
