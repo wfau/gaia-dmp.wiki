@@ -101,7 +101,8 @@ What would meet our user's expectations in terms of:
 ## Update:
 After a meeting on the 19th of June, here are some updates & answers to the above questions based on our discussions:
 
-* We will not provide access to anonymous ussers.
+* We will not provide access to anonymous users.
+* We will limit the number of concurrent notebook users from the top-level landing page to, e.g. 10 users (as appropriate to the OpenStack resource allocation).
 * We need levels (once you registered you are level 0, power users get higher account level)
 * Once we have multiple users, something like a queuing system or reservation system.
 * We need to define a minimum set of libraries and their versions our MVP
