@@ -23,10 +23,11 @@ Development Cost:
 Threats:
    * Manual management of users. We need to manually add username & passwords in a configuration file or database.
    * Registration is manual, so users send us an email and we manually create account for them
-   * Management effort very high, not good if we want to serve a large amount of users
+   * ~~Management~~ _Administration (dm)_ effort very high, not good if we want to serve a large amount of users
+   * _General Data Protection Regulation [GDPR](https://gdpr-info.eu/)_
   
 Benefits:
-   * Simpler to implement
+   * ~~Simpler to implement (dm)~~
    * Minimal cost of development if we are only supporting a small set (<10) of beta testers for our December release
 
 
