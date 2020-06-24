@@ -17,6 +17,8 @@ User requests access via email. We manually create the account and send the user
 
 Development Cost:
    * Username and password storage (Configuration or Database)
+   * _Administration email for registering users [dm]_
+   * _Administration process for registering users [dm]_
    * Web service & UI form to handle login
    * Propagate access token from portal to Zeppelin
 
@@ -30,7 +32,7 @@ Benefits:
    * ~~Simpler to implement [dm]~~
    * Minimal cost of development if we are only supporting a small set (<10) of beta testers for our December release
 Limits:
-   * _Less than 10 beta testers for December release [dm]_
+   * _Less than 10 users [dm]_
 
 ### Automated Username & Pass 
 
@@ -44,13 +46,16 @@ Development Cost:
    * Propagate access token from portal to Zeppelin
 
 Threats:
-   * Additional development effort
+   * ~~Additional development effort [dm]~~
    * We still may need manual effort authorizing users
+   * _General Data Protection Regulation [GDPR](https://gdpr-info.eu/) [dm]_
 
 Benefits:
    * Less manual effort managing users
    * Automated registration/login meets user expectations
 
+Limits:
+   * _More than 10 users release [dm]_
 
 ### Automated Username/Pass & OAuth
 
@@ -59,8 +64,8 @@ Same process as the automated login described above, but additionally, user can 
 
 Development Cost: 
   * All of the above 
-  * OAuth service 
-  * Connect OAuth account to user account stored in our database (?)
+  * OAuth service _we don't create these, but we still need to develop connectors for them_
+  * Connect OAuth account to user account stored in our database ~~(?)~~
 
 Threats:
   * We haven't created an OAuth login system before, unknown cost of development effort 
@@ -68,6 +73,7 @@ Threats:
 Benefit:
   * Easier access for users. (i.e. just use an existing service like Github, you don't need to remember another username/pass)
   * There are tutorials available for doing OAuth. (Very commonly used)
+   * _Some of General Data Protection Regulation [GDPR](https://gdpr-info.eu/) may be handled to OAuth provider [dm]_
 
 
 ***
@@ -88,20 +94,20 @@ Development Cost:
    Service needs to be able to stop and get deleted after the given timeframe.
  * Clusters need to be deployable from a given configuration where we specify shape/size/other metadata (RAM, Cores, 3d party Libraries, other)
  * Build service to manage Quotas to limit how much they can book and for how long (i.e. stop/undefine cluster when time exceeded)
- * Additional Development effort not listed
+ * ~~Additional Development effort not listed~~[dm]
 
 
 Threats:
 
  * Development Effort required to build and manage resource booking system 
- * Allocating an exclusive platform for every session costs more in resources
- * Starting up a new Kubernetes cluster can take 10 - 20 minutes depending on the system load, 
- * Doesn’t really work for running a quick experiment on an interactive notebook platform today.
- * We may be wasting Openstack resources if we allocate but they are not used. Allocated resources are only available to that users, so they most likely will be under-utilizing them.
+ * Allocating an exclusive platform for every session costs more in resources. _(shared resources avoids this [dm])_
+ * Starting up a new Kubernetes cluster can take 10 - 20 minutes depending on the system load. _(shared resources avoids this [dm])_
+ * Doesn’t really work for running a quick experiment on an interactive notebook platform today. _(shared resources avoids this [dm])_
+ * We may be wasting Openstack resources if we allocate but they are not used. Allocated resources are only available to that users, so they most likely will be under-utilizing them. _(shared resources avoids this [dm])_
 
 Benefits:
 
- * Avoids a lot of the user account handling needed for a shared platform
+ * ~~Avoids a lot of the user account handling needed for a shared platform [dm]~~
  * Provides guarantee of availability for the selected resources at the given timeframe
  * Suitable for a long-running job (several days)
  * Addresses the problem of multiple concurrent users using up all the available resources at a given time, meaning any new jobs have to wait for all others to complete
@@ -113,14 +119,14 @@ Benefits:
 
 User is able to create a "small" package (i.e. X worker nodes, Z Gb RAM ..) and immediately connect to it to start running Spark jobs.
 User will be able to book resources as described above
-
+_(why just 'small' [dm])_
 
 Development Costs:
- * Additional Development effort
- * Manage available resources in an automated way, limit how many small clusters can be run, so that any booked clusters are not affected
- * Clean up service that deletes idle small clusters
- * Notification system that checks if there are available resources, and if not notifies users
- * Additional Development effort not listed
+ * ~~Additional Development effort~~[dm]
+ * Manage available resources in an automated way, limit how many small clusters can be run, so that any booked clusters are not affected _(this also applies to reservations [dm])_
+ * Clean up service that deletes idle small clusters _(this also applies to reservations [dm])_
+ * Notification system that checks if there are available resources, and if not notifies users _(this also applies to reservations [dm])_
+ * ~~Additional Development effort not listed~~[dm]
 
 
 Threats:
@@ -144,7 +150,7 @@ Development Costs:
  * Synchronise the accounts on all of the compute and storage nodes
  * Prevent people from over writing each others files.
  * Investigate & Implement notification system, for notifying user about queue status
- * Additional Development effort not listed
+ * ~~Additional Development effort not listed~~[dm]
 
 
 Threats:
@@ -153,16 +159,16 @@ Threats:
    Unless we notify the user of what is going on, this will be a bad user experience
  * A few bad jobs might slow down the system for others
    To minimize this we would have to limit the amount of resources (cores, RAM) that a single job can use. But in this case we would be limiting the resources we provide to each user, thus performance would go down, unless the resources a user can utilize change based on roles. (power users get more cores & RAM)  
-
+  * _What happens if 10, 25, 50, 100 users all try to run the example analyses [dm]_
 
 Benefits:
- * (Potentially) easier to implement
- * Better Openstack resource utilization
+ * ~~(Potentially) easier to implement[dm]~~ _how?[dm]_
+ * ~~Better Openstack resource utilization[dm]~~ _how?[dm]_
 
 
 ### Individual (Dynamically Reserved) platforms with a queue
 
-In this usage scenario, once logged in a user will be able to immediately create a cluster of a given size, assuming there are currently resources available. This is similar to the calendar based system, only it is a first-come-first-serve scenario, where users are able to get immediate access to a cluster, if one is available.
+In this usage scenario, once logged in a user will be able to immediately create a cluster of a given size, assuming there are currently resources available. This is similar to the calendar based system, only it is a first-come-first-serve scenario, where users are able to get immediate access to a cluster, if one is available. _does this have a calendar or not?[dm]_
 
 This process will either take a few minutes to complete of we have to create the cluster at that moment, or it will be immediate if we create them before they are needed.
 
@@ -182,11 +188,12 @@ Development Costs:
 
 
 Threat:
- * Management and development effort building services to automatically handle creating new clusters based on demand, clearing idle clusters
- * Management and development effort handling queue of users
+ * ~~Management and[dm]~~ development effort building services to automatically handle creating new clusters based on demand, clearing idle clusters
+ * ~~Management and[dm]~~ development effort handling queue of users
  * Managing quotas and maximum lifetime of clusters 
  * If we can't create the clusters beforehand, there may be delay (minutes) while cluster is created
  * Overall complexity
+ * _What happens if queue busy for 5min, 50min, 5 days ?[dm]_
 
 Benefits:
  * (Potentially) better user experience. Users have immediate access to clusters of different sizes without having to reserve at a specific time.
