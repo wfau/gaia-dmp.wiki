@@ -103,7 +103,6 @@ After a meeting on the 19th of June, here are some updates & answers to the abov
 
 * We will not provide access to anonymous ussers.
 * We need levels (once you registered you are level 0, power users get higher account level)
-* We can have a working system without Reservation System
 * Once we have multiple users, something like a queuing system or reservation system.
 * We need to define a minimum set of libraries and their versions our MVP
 * If we can, a user friendly way of showing that your job is in a queue would be sufficient
