@@ -105,9 +105,9 @@ After a meeting on the 19th of June, here are some updates & answers to the abov
 * We need levels (once you registered you are level 0, power users get higher account level)
 * Once we have multiple users, something like a queuing system or reservation system.
 * We need to define a minimum set of libraries and their versions our MVP
-* If we can, a user friendly way of showing that your job is in a queue would be sufficient
-* If a new user is just just getting familiar with the system, they will be willing to wait (even overnight) as long as they can see that their job is in a queue.
-* Running a job and having it wait with a running status for X+ hours (X~=5)  without feedback would not be sufficient. If the feedback is that your job is in a queue, then it would be ok
+* If we can, an informative message showing that your Spark job is in a queue would be sufficient
+* If a new user is just just getting familiar with the system, they will be willing to wait (even overnight) as long as they can see that their Spark job is in a queue.
+* Running a Spark job and having it wait with a running status for X+ hours (X~=5)  without feedback would not be sufficient. If the feedback is that your job is in a queue, then it would be ok
 * Fuctionality > immediacy
 * They might want to extract up to 100 GB or more off the system
 * We should provide 10 GB at a minimum per user for scratch space
