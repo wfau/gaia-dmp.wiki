@@ -1,7 +1,3 @@
-# Zeppelin Component Breakdown
-
-***
-
 This page describes a number of features that are available with Zeppelin related to Authentication, Storage, and Git integration.
 Most of the content is extracted from the Zeppelin Docs page here:
 http://zeppelin.apache.org/docs/0.8.2/
@@ -10,10 +6,10 @@ There are also a number of tutorials describing how to implement features that a
 
 ***
 
-
 ## Notebook Storage
 
 Apache Zeppelin has a pluggable notebook storage mechanism controlled by zeppelin.notebook.storage configuration option with multiple implementations. 
+
 Some of the relevant implementations are listed here, for the full documentation see:
 http://zeppelin.apache.org/docs/0.8.2/setup/storage/storage.html
 
@@ -46,10 +42,12 @@ To enable versioning for all your local notebooks though a standard Git reposito
 
 ### Notebook Storage in GitHub
 
-Link: https://zeppelin.apache.org/docs/0.8.0/setup/storage/storage.html#notebook-storage-in-github
+https://zeppelin.apache.org/docs/0.8.0/setup/storage/storage.html#notebook-storage-in-github
+
 The Zeppelin documentation describes that it is possible to integration Zeppelin with a Github repo, so that you can manage notebook versions
 
 Github actions that can be performed from the Zeppelin UI:
+
 * Pushing Commits to GitHub
 * Restore a Commit from GitHub
 * Pull Request from ZeppelinUI
@@ -94,16 +92,18 @@ And set the zeppelin.notebook.storage propery to org.apache.zeppelin.notebook.re
 
 The access token could be obtained by following the steps on this link https://github.com/settings/tokens
 
-Note: How this works with multiple users? 
+Note: 
+
+How this works with multiple users? 
 It seems that this configuration links to a single Notebook & Github repo. 
 For multiple users, having one Zeppelin per user may allow us to link Github repos to individual users. 
 
 Related Links:
+
 https://docs.qubole.com/en/latest/user-guide/notebooks-and-dashboards/notebooks/zep-notebooks/managing-notebook-versions/link-notebook-github.html
 https://community.cloudera.com/t5/Community-Articles/How-To-Store-Zeppelin-Notes-in-GitHub-repo/ta-p/247398
 
 Importing/uploading notebooks is also available using the "Import Note" Button and entering a URL with the location of the Zeppelin Notebook.
-
 
 
 ### Notebook storage in HDFS
@@ -150,6 +150,7 @@ http://zeppelin.apache.org/docs/0.8.2/setup/security/shiro_authentication.html
 ### OAuth
 
 OAuth may be possible with Zeppelin, but there doesn't seem to be an out of the box solution
+
 Zeppelin uses Apache Shiro for authentication, and there some blogs that describe how to do SSO with OAuth and Shiro:
 https://developer.okta.com/blog/2020/05/11/java-shiro-oauth
 
@@ -202,6 +203,7 @@ This is available using Shiro, described above
 ### Managing Notebook Permission
 
 http://zeppelin.apache.org/docs/0.8.2/setup/security/notebook_authorization.html
+
 You can set Zeppelin notebook permissions in each notebooks. Of course only notebook owners can change this configuration. Just click Lock icon and open the permission setting page in your notebook.
 
 As you can see, each Zeppelin notebooks has 3 entities :
