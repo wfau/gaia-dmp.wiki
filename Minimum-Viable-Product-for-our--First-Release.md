@@ -38,8 +38,9 @@ The following describes the type of actions a user will be able to take when usi
 * Our service will provide a set of Python libraries that are to be determined (i.e. pandas, hdbscan, matplotlib)
 * Base image will be available to all users without booking. Available != Guaranteed.
 * If there are no resources available, notification will be shown to user to let them know that "You are currently Queue position: 15", or alternatively simply a friendly message saying that there are no available resources.
-_the message text implies we will have a queueing system [dm]_
-* Reserved services are guaranteed for the given timeframe. (With exceptions of service failure, which should happen gracefully) _'reserved services' implies a booking system to reserve them [dm]_
+   * _the message text implies a queueing system [dm]_
+* Reserved services are guaranteed for the given timeframe. (With exceptions of service failure, which should happen gracefully)
+   * _'reserved services' implies a booking system to reserve them [dm]_
 * Users can move data from intermediate to persistent storage.
 
 
@@ -49,7 +50,8 @@ Here we expand on some of the non-functional requirements for our MVP such as st
 User Notebooks will be stored permanently (unless deleted) in a persistent data store to be determined. User accounts will be assigned a quota for persistent storage that cannot be exceeded. Intermediate data that is produced when running individual cells in Zeppelin will be temporarily stored for a given amount of time. When cleared, the service will clear and reset the notebook status so that we avoid any issues with missing intermediate Spark/Zeppelin data. 
 
 ### Scalability
-It will be able to support concurrent Spark jobs from multiple users (tbd.. 10?) by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner. As the volume of Science data, as well potentially the number of users is expected to grow, we should build the system in a way that scales horizontally by adding worker nodes as much as possible. "allow users to run immediately doesn't require a queue, just a single click short cut to book resources now [dm]"
+It will be able to support concurrent Spark jobs from multiple users (tbd.. 10?) by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner. As the volume of Science data, as well potentially the number of users is expected to grow, we should build the system in a way that scales horizontally by adding worker nodes as much as possible.
+   * _"allow users to run immediately doesn't require a queue, just a single click short cut to book resources and use them now [dm]_
 
 ### Performance
 The performance of our service will depend on each particular Spark job, but we will define a set of example notebooks as benchmark tests, with maximum runtime values for each, and will expect the production service to run all queries below this max value, regardless of the number of concurrent users.
