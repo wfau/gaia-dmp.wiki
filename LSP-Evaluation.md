@@ -1,7 +1,5 @@
 ## Evaluation of the LSST Science Platform (including the DASK panel)
-
-
-
+See issue [#131](https://github.com/wfau/aglais/issues/131)
 
 The LSST Science Platform consists of the following components:
 
