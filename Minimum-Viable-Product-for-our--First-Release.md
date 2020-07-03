@@ -1,4 +1,5 @@
 # Minimum Viable Product - First Release (December 2020)
+See issue [#130](https://github.com/wfau/aglais/issues/130)
 
 The following describes what we define as an MVP (Minimum Viable Product) for our first release which is due in December 2020. 
 
