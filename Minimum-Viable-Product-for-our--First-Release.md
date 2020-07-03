@@ -51,7 +51,7 @@ User Notebooks will be stored permanently (unless deleted) in a persistent data 
 
 ### Scalability
 It will be able to support concurrent Spark jobs from multiple users (tbd.. 10?) by a resource booking system, or queue, or potentially a combination of the two, i.e. allow any user to run a query on a minimal resource allocation (i.e. small cluster), but also allow registered users to book resources for a given timeframe. If the service fails it should fail gracefully, for example in the case of no available resources, this information should be displayed to the user in a friendly manner. As the volume of Science data, as well potentially the number of users is expected to grow, we should build the system in a way that scales horizontally by adding worker nodes as much as possible.
-   * _"allow users to run immediately doesn't require a queue, just a single click short cut to book resources and use them now [dm]_
+   * _"allow users to run immediately" doesn't require a queue, just a single click short cut to book resources and use them now [dm]_
 
 ### Performance
 The performance of our service will depend on each particular Spark job, but we will define a set of example notebooks as benchmark tests, with maximum runtime values for each, and will expect the production service to run all queries below this max value, regardless of the number of concurrent users.
