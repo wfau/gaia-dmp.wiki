@@ -1,7 +1,6 @@
-The following describes the experience a user will get when they access our Science Platform. 
-
 See issue [#130](https://github.com/wfau/aglais/issues/130)
 
+The following describes the experience a user will get when they access our Science Platform. 
 
 The goal of this page, is to provide different possible paths with the cost in development for each associated with it, so that we can have a better idea of what is possible as a Minimum Viable Product deliverable.
 
