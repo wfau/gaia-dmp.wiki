@@ -38,7 +38,7 @@ The following describes the type of actions a user will be able to take when usi
 * Our service will provide a set of Python libraries that are to be determined (i.e. pandas, hdbscan, matplotlib)
 * Base image will be available to all users without booking. Available != Guaranteed.
 * If there are no resources available, notification will be shown to user to let them know that "You are currently Queue position: 15", or alternatively simply a friendly message saying that there are no available resources.
-_the message test implies we will have a queueing system [dm]_
+_the message text implies we will have a queueing system [dm]_
 * Reserved services are guaranteed for the given timeframe. (With exceptions of service failure, which should happen gracefully) _'reserved services' implies a booking system to reserve them [dm]_
 * Users can move data from intermediate to persistent storage.
 
