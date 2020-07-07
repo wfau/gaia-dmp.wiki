@@ -96,3 +96,10 @@ You can generate an appropriate encryption key any way you'd like - for instance
 `openssl enc -aes-128-cbc -k secret -P -md sha1`
 
 Important: storing your encryption key in a configuration file is not advised. Depending on your environment security needs, you may want to consider utilizing a credentials server, storing the ZEPPELINCREDENTIALSENCRYPT_KEY as an OS env variable, or any other approach that would not colocate the encryption key and the encrypted content (the credentials.json file).
+
+## Zeppelin Environment Variables
+
+List of environment variables that are defined in conf/zeppelin-env.sh can be found here:
+https://zeppelin.apache.org/docs/0.8.1/setup/operation/configuration.html#zeppelin-properties
+
+Can we override those values, if we pass in custom env variables?
