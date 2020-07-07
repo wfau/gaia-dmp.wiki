@@ -103,3 +103,13 @@ List of environment variables that are defined in conf/zeppelin-env.sh can be fo
 https://zeppelin.apache.org/docs/0.8.1/setup/operation/configuration.html#zeppelin-properties
 
 Can we override those values, if we pass in custom env variables?
+
+From this link:
+https://stackoverflow.com/questions/40298155/is-it-possible-to-set-global-variables-in-a-zeppelin-notebook
+
+Using z.put and z.get can share variable over different notebooks.
+
+```
+z.put("name", "zeppelin")
+z.get("name")
+```
