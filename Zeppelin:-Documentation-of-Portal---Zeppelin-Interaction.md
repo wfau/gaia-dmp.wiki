@@ -216,4 +216,6 @@ We can also setup cron jobs using the REST API
 
 https://zeppelin.apache.org/docs/0.8.0/usage/other_features/cron_scheduler.html
 
+## Authentication for NGINX
 
+https://zeppelin.apache.org/docs/0.6.2/security/authentication.html
