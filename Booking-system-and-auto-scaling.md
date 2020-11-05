@@ -28,8 +28,11 @@ The data from the booking system will also enable us to predict periods of very 
 
 Currently this means a manual process of negotiation between our project and the cloud platform providers to increase the quotas allocated to our project. We plan to work with the cloud platform providers to automate this process as much as possible.
 
-We understand that StackHPC have received approval for their plans to deploy the Blazar[1] resource booking component on the Openstack platform at Cambridge. When this becomes available we will work with StackHPC to explore ways to integrate our end-user booking system with the Blazar resource booking system to automate the process as much as possible.
+At the UKRI Cloud Working Group meeting in March 2020[1], StackHPC outlined their plans to deploy the Blazar[2] resource booking component on the Cambridge Openstack platform. 
+
+We understand that StackHPC have received approval for this to go ahead in 2021, and we look forward to working with StackHPC to explore ways to integrate our end-user booking system with the Blazar resource booking system to automate the process of on demand resource allocation as much as possible.
 
 The goal is to have a system that uses the available resources as efficiently as possible. Using the booking system to predict the level of demand, allocating the required resources in to be ready when needed and returning them to the system when they are no longer required.
 
-[1] https://docs.openstack.org/blazar/latest/
+[1] https://cloud.ac.uk/workshops/mar2020/autoscaling-reservation-contention-and-preemption-the-coral-reef-cloud/
+[2] https://docs.openstack.org/blazar/latest/
