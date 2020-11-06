@@ -1,3 +1,7 @@
+The following calculations assume that the example analysis provided by Roger Mor is totally dependent on the available cpu cores and not limited by disc I/O bandwidth, network bandwidth or any of the other myriad resource limits and metrics.
+
+That is probably _not_ a valid assumption, but until we have run multiple tests with multiple configurations, we have to assume it is true for now.
+
 If it takes _H_ cpu hours to complete Roger's analysis, then how many cores we need depends on how fast we want to complete it.
 If we want to complete the whole thing in 1 hour, then we need _H_ vCPU cores.
 
