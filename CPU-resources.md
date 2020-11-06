@@ -1,5 +1,4 @@
 If it takes _H_ cpu hours to complete Roger's analysis, then how many cores we need depends on how fast we want to complete it.
-
 If we want to complete the whole thing in 1 hour, then we need _H_ vCPU cores.
 
     cpuhr = 10^5
