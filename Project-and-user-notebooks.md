@@ -1,5 +1,7 @@
 # Notebook management
 How do we want to manage the curated and user owned notebooks?
+<br>
+issue [#235](/wfau/aglais/issues/235)
 
 Starting with a simple list of questions that we can fill out as we think about them.
 
