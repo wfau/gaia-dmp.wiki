@@ -28,7 +28,9 @@ Timings will vary on the day, some parts will take longer, some parts will be sh
    * ...
 
 13:50 Science uses cases - Nigel Hambly
-   * ...
+   * Simple sky map example(s)
+   * PySpark SQL UDF example
+   * Machine learning workflow
 
 14:00 Aglais team available for Q/A and discussion ..
 
