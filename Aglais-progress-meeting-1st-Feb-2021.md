@@ -10,6 +10,8 @@ Timings will vary on the day, some parts will take longer, some parts will be sh
    * Deployment tools - Ansible, Helm, Terraform
 
 13:10 Kubernetes on IRIS/Openstack - Gareth Francis
+   * Openstack at RAL and Somerville
+   * Deploying Kubernetes with Rancher
 
 13:20 Storage technologies - Dave Morris
    * Hadoop HDFS on Openstack Cinder
@@ -20,11 +22,12 @@ Timings will vary on the day, some parts will take longer, some parts will be sh
    * Comparison between RSP and Aglais
 
 13:40 Dask for Lasair - Roy Williams
-   * 
+   * ...
 
 13:50 Science uses cases - Nigel Hambly
-   * 
+   * ...
 
+14:00 Discussion and Q/A ..
 
 
 
