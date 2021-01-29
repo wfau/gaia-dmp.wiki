@@ -9,7 +9,8 @@ Timings will vary on the day, some parts will take longer, some parts will be sh
 
 13:00 - Deployment technologies - Dave Morris
    * Job schedulers - Hadoop/Yarn, Kubernetes
-   * Deployment tools - Ansible, Helm, Terraform
+   * Deployment tools - Openstack, Ansible, Magnum, Helm, Terraform
+   * Create and delete scripts
 
 13:10 Kubernetes on IRIS/Openstack - Gareth Francis
    * Openstack at RAL and Somerville
