@@ -29,7 +29,7 @@ We can have some quick questions after each talk, and then a longer Q/A session 
    * CephFS with Openstack Manila 
    * [Slides (PDF)](https://github.com/Zarquan/jordanita/blob/main/presentations/20210201/20210201-storage.pdf)
 ---
-13:30 Rubin Observatory science platform - Stelios
+13:30 Rubin Observatory science platform - Stelios Voutsinas
    * Comparison between RSP and Aglais
 
 ---
