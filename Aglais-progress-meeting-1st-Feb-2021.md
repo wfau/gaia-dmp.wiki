@@ -33,7 +33,7 @@ We can have some quick questions after each talk, and then a longer Q/A session 
 
 ---
 13:40 Dask for Lasair - Roy Williams
-   * ...
+   * Experiments with Dask 
 
 ---
 13:50 Science uses cases - Nigel Hambly
