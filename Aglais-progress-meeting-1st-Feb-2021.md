@@ -15,6 +15,7 @@ We can have some quick questions after each talk, and then a longer Q/A session 
    * Job schedulers - Hadoop/Yarn, Kubernetes
    * Deployment tools - Openstack, Ansible, Magnum, Helm, Terraform
    * Create and delete scripts
+   * [Slides (PDF)](https://github.com/Zarquan/jordanita/blob/main/presentations/20210201/20210201-technologies.pdf) 
 
 ---
 13:10 Kubernetes on IRIS/Openstack - Gareth Francis
@@ -26,7 +27,7 @@ We can have some quick questions after each talk, and then a longer Q/A session 
    * Hadoop HDFS on Openstack Cinder
    * Amazon S3 with Openstack Swift
    * CephFS with Openstack Manila 
-
+   * [Slides (PDF)](https://github.com/Zarquan/jordanita/blob/main/presentations/20210201/20210201-storage.pdf)
 ---
 13:30 Rubin Observatory science platform - Stelios
    * Comparison between RSP and Aglais
