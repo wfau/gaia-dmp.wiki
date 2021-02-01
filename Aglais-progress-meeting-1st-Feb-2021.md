@@ -1,7 +1,9 @@
 Presentations and Q/A session about the technologies we have chosen and how the implementation is progressing.
 
 * Date/time: 1st Feb 2021 13:00-14:00
-* Location: Zoom meeting
+* Location: [Zoom meeting](https://ed-ac-uk.zoom.us/j/6494710998?pwd=aDk0SWRnZVN3NWpWeTdrbFFmRmtjdz09) 
+   * Meeting ID: 649 471 0998
+   * Passcode: 597554
 
 The meeting is intended as an informal workshop, with a mixture of talks and time for questions and discussion.
 The schedule is a rough guide to try to fit all the talks into an hour.
