@@ -46,7 +46,7 @@ QN. Why Zeppelin notebooks as opposed to the more common Jupyter style?
 
 
 
-### Acknowledgements
+## Acknowledgements
 
 We are grateful to Gaia DPAC colleagues at the University of Barcelona for developing the prototype Gaia Data Analytics Facility on which the UK Gaia DMP is based. We gratefully acknowledge help and support from all our Gaia DPAC colleagues in developing this service.
 
