@@ -2,13 +2,14 @@
 
 ## Introduction
 
-The UK Gaia Data Mining Platform is a science platform for large-scale exploitation of the publicly released Gaia data products. It provides a notebook-based environment to enable users to bring their code to the data co-located with distributed compute facilities via the Apache-Spark ecosystem. The Gaia DMP is particularly suited to scale-out workflows requiring some level of high performance and/or high throughput, for example:
+The UK Gaia Data Mining Platform is a science platform for large-scale exploitation of the publicly released Gaia data products. It provides a notebook-based environment to enable users to bring their code to the data which is co-located with distributed compute facilities provided via the Apache-Spark ecosystem. The Gaia DMP is particularly suited to scale-out workflows requiring some level of high performance and/or high throughput, for example:
 - bulk trawls through datasets;
 - large-scale statistical analyses;
 - machine learning applications;
 - ...
 
-Note that usages involving detailed study of a limited number of individual objects are of course supported by the Gaia DMP. However they are more suitably targeted on other richly-functioned archive services, employing relational technology and ADQL/TAP, like the ESA Gaia Archive (or one of it's partners or affiliates).
+without recourse to bulk download of large volumes of data (much of which may be irrelevant to a given science application).
+In short, the Gaia DMP is intended to cover the kinds of usage scenarios not covered by relational (SQL) based archive systems. Usages involving detailed study of a limited number of individual objects are of course supported by the Gaia DMP. However they are more suitably targeted on other richly-functioned archive services, employing relational technology and ADQL/TAP, like the ESA Gaia Archive (or one of it's partners or affiliates).
 
 ## What the service can do
 
@@ -26,7 +27,7 @@ Q1. What language(s) does the platform support?
 > A1: Python is the primary language supported by the Gaia DMP. (Other interpreters may be added and supported if there is sufficient demand?)
 
 Q2. What datasets are hosted on the platform?
-> A2: Currently Gaia E/DR3 is hosted on the platform along with DPAC cross-matches to, and original catalogue records from, PanSTARRS1, 2MASS and AllWISE. 
+> A2: Currently Gaia E/DR3 is hosted on the platform along with DPAC cross-matches to, and original catalogue records from PanSTARRS1, 2MASS and AllWISE. 
 
 Q3. Do I need to have experience in distributed computing to use the platform?
 > A3: No. Example notebooks are provided that illustrate typical workflows and explain how to use the PySpark data frame Application Programming Interface. This hides much of the raw Spark distributed computing syntax from the novice user. PySpark even has a familiar SQL interface to make the transition from using an ADQL-based archive system as easy as possible for beginners.
