@@ -2,13 +2,13 @@
 
 ## Introduction
 
-The UK Gaia Data Mining Platform is a science platform for large-scale exploitation of the publicly released Gaia data products. It provides a notebook-based environment to enable users to bring their code to the data which is co-located with distributed compute facilities provided via the Apache-Spark ecosystem. The Gaia DMP is particularly suited to scale-out workflows requiring some level of high performance and/or high throughput, for example:
+The UK Gaia Data Mining Platform is a science platform for large-scale exploitation of the publicly released Gaia data products. It provides a notebook-based environment to enable users to bring their code to the large volume of data which is co-located with distributed compute facilities provided via the Apache-Spark ecosystem. The Gaia DMP is particularly suited to scale-out workflows requiring some level of high performance and/or high throughput, for example:
 - bulk trawls through datasets;
 - large-scale statistical analyses;
 - machine learning applications;
 - ...
 
-without recourse to bulk download of large volumes of data (much of which may be irrelevant to a given science application).
+<!--without recourse to bulk download of large volumes of data (much of which may be irrelevant to a given science application).-->
 In short, the Gaia DMP is intended to cover the kinds of usage scenarios not covered by relational (SQL) based archive systems. Usages involving detailed study of a limited number of individual objects are of course supported by the Gaia DMP. However they are more suitably targeted on other richly-functioned archive services, employing relational technology and ADQL/TAP, like the ESA Gaia Archive (or one of it's partners or affiliates).
 
 ## What the service can do
