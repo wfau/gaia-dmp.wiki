@@ -39,7 +39,7 @@ Q3. Do I need to have experience in distributed computing to use the platform?
 .
 
 QN. Why Zeppelin notebooks as opposed to the more common Jupyter style?
-> AN: The user interface employs Zeppelin notebooks as these are an integral part of the Apache Spark ecosystem and as such require fewer interface layers. Zeppelin also has the advantage of offering language interpreters other than Python, and even the possibility to mix those within a single notebook.
+> AN: The user interface employs Zeppelin notebooks as these are an integral part of the Apache Spark ecosystem and as such require fewer interface layers. Zeppelin also has the advantage of offering language interpreters other than Python, and even the possibility to mix those within a single notebook. Note that you can import and export Python notebooks in ipynb format on the Gaia DMP.
 
 ...
 
