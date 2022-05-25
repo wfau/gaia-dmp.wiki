@@ -20,7 +20,7 @@ In short, the Gaia DMP is intended to cover the kinds of up-scale usage scenario
 
 For a user account on the Gaia DMP please email gaiadmp-support@roe.ac.uk
 
-When your account is set up access to the system here: [https://dmp.gaia.ac.uk/](http://dmp.gaia.ac.uk:8080/)
+When your account is set up access the system here: [https://dmp.gaia.ac.uk/](http://dmp.gaia.ac.uk:8080/)
 <!-- the active URL will need to be updated to the rendered one when correctly migrated and configured-->
 
 ## Frequently Asked Questions
