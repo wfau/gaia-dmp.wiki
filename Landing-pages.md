@@ -13,14 +13,12 @@ In short, the Gaia DMP is intended to cover the kinds of up-scale usage scenario
 ## What the service can do
 
 The service allows users to run their code in a distributed execution environment co-located with the data. This provides for example 
-- the means for quick and easy visualisation of arbitrary catalogue quantities over the whole sky;
+- the means for quick and easy visualisation of arbitrary catalogue quantities over the whole sky
 - a high degree of end-user programmability for large scale statistical analysis
 - easy interfaces to common Machine Learning algorithms
 - straightforward access to the bulk Gaia data products (presently amounting to ~10 TB)
 
 ![Gaia DMP screenshots](http://www-wfau.roe.ac.uk/www-data/GDMP%20screenshots%20montage.png)
-
-
 
 ## How to get access to the system
 
