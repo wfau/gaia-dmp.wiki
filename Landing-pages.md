@@ -12,7 +12,11 @@ In short, the Gaia DMP is intended to cover the kinds of up-scale usage scenario
 
 ## What the service can do
 
-- Brief description with illustrative examples (e.g. screenshots from example notebooks).
+The service facilitates
+- quick and easy visualisation of arbitrary catalogue quantities over the whole sky 
+- bla bla
+
+![Gaia DMP screenshots](http://www-wfau.roe.ac.uk/www-data/GDMP%20screenshots%20montage.png)
 
 
 
@@ -32,22 +36,10 @@ Q2. What datasets are hosted on the platform?
 > A2: Currently Gaia E/DR3 is hosted on the platform along with DPAC cross-matches to, and original catalogue records from PanSTARRS1, 2MASS and AllWISE. 
 
 Q3. Do I need to have experience in distributed computing to use the platform?
-> A3: No. Example notebooks are provided that illustrate typical workflows and explain how to use the PySpark data frame Application Programming Interface. This hides much of the raw Spark distributed computing syntax from the novice user. PySpark even has a familiar SQL interface to make the transition from using an ADQL-based archive system as easy as possible for beginners.
+> A3: No. Example notebooks are provided that illustrate typical workflows and explain how to use the PySpark data frame Application Programming Interface. This hides much of the raw Spark distributed computing syntax from the novice user. PySpark even has a familiar SQL interface to make the transition from using an ADQL-based archive system as easy as possible for beginners. All that is really required to get started is a basic knowledge of Python and structured querying of data (e.g. SQL). Familiarity with Numpy, Pandas and vectorised processing techniques will help in getting the most out of the system. 
 
-.
-
-.
-
-.
-
-QN. Why Zeppelin notebooks as opposed to the more common Jupyter style?
-> AN: The user interface employs Zeppelin notebooks as these are an integral part of the Apache Spark ecosystem and as such require fewer interface layers. Zeppelin also has the advantage of offering language interpreters other than Python, and even the possibility to mix those within a single notebook. Note that you can import and export Python notebooks in ipynb format on the Gaia DMP.
-
-...
-
-
-
-
+Q4. Why Zeppelin notebooks as opposed to the more common Jupyter style?
+> A4: The user interface employs Zeppelin notebooks as these are an integral part of the Apache Spark ecosystem and as such require fewer interface layers. Zeppelin also has the advantage of offering language interpreters other than Python, and even the possibility to mix those within a single notebook. Note that you can import and export Python notebooks in ipynb format on the Gaia DMP.
 
 ## Acknowledgements
 
