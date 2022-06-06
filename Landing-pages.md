@@ -44,6 +44,6 @@ Q4. Why Zeppelin notebooks as opposed to the more common Jupyter style?
 
 We are grateful to Gaia DPAC colleagues at the University of Barcelona for developing the prototype Gaia Data Analytics Facility on which the UK Gaia DMP is based. We gratefully acknowledge help and support from all our Gaia DPAC colleagues in developing this service.
 
-Computing facilities for development and hosting are provisioned via the UK e-Infrastructure for Research and Innovation at the Science and Technology Facilities Council (the IRIS project). We thank IRIS for generous allocations of computing resources and we are grateful to the University of Cambridge DiRAC service for providing them. 
+Computing facilities for development and hosting are provisioned via the [UK e-Infrastructure for Research and Innovation at the Science and Technology Facilities Council (the IRIS project)](https://www.iris.ac.uk). We thank IRIS for generous allocations of computing resources and we are grateful to the University of Cambridge [DiRAC service](https://dirac.ac.uk) for providing them. 
 
-Staff funding for the development and operation of the UK Gaia Data Mining Platform is provided by the UK Science and Technology Facilities Council.
+Staff funding for the development and operation of the UK Gaia Data Mining Platform is provided by the [UK Science and Technology Facilities Council](https://www.ukri.org/councils/stfc/).
