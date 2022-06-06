@@ -29,7 +29,7 @@ When your account is set up access the system [here](http://dmp.gaia.ac.uk:8080/
 ## Frequently Asked Questions
 
 Q1. What language(s) does the platform support?
-> A1: Python is the primary language supported by the Gaia DMP. (Other interpreters may be added and supported if there is sufficient demand?)
+> A1: Python is the primary language supported by the Gaia DMP. (Other interpreters may be added and supported if there is sufficient demand).
 
 Q2. What datasets are hosted on the platform?
 > A2: Currently Gaia E/DR3 is hosted on the platform along with DPAC cross-matches to, and original catalogue records from PanSTARRS1, 2MASS and AllWISE. 
