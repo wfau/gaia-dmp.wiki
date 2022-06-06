@@ -7,9 +7,7 @@ The UK Gaia Data Mining Platform is a science platform for large-scale exploitat
 - large-scale statistical analyses
 - machine learning applications
 
-without ~~recourse to bulk download of~~ _having to download_ large volumes of data ~~(much of which may be irrelevant to a given science application)~~.
-
-~~In short, the Gaia DMP is intended to cover the kinds of up-scale usage scenarios not covered by relational (SQL) based archive systems. Usages involving detailed study of a limited number of individual objects are of course supported by the Gaia DMP. However they are more suitably targeted on other richly-functioned archive services, employing relational technology and ADQL/TAP, like the ESA Gaia Archive (or one of it's partners or affiliates).~~ _This page should be about what GaiaDMp **can** do, not what other platforms can't.
+without having to download large volumes of data.
 
 ## What the service can do
 
@@ -25,8 +23,8 @@ The service allows users to run their code in a distributed execution environmen
 
 For a user account on the Gaia DMP please email gaiadmp-support@roe.ac.uk
 
-When your account is set up access the system here: [https://dmp.gaia.ac.uk/](http://dmp.gaia.ac.uk:8080/)
-<!-- the active URL will need to be updated to the rendered one when correctly migrated and configured-->
+When your account is set up access the system [here](http://dmp.gaia.ac.uk:8080/).
+<!-- N.B. the active URL is in the process of being updated to https -->
 
 ## Frequently Asked Questions
 
