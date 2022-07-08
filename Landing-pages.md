@@ -23,7 +23,7 @@ The service allows users to run their code in a distributed execution environmen
 
 For a user account on the Gaia DMP please email gaiadmp-support@roe.ac.uk
 
-When your account is set up access the system [here](http://dmp.gaia.ac.uk:8080/).
+When your account is set up access the system [here](https://dmp.gaia.ac.uk/).
 <!-- N.B. the active URL is in the process of being updated to https -->
 
 ## Frequently Asked Questions
