@@ -9,6 +9,6 @@
 
 ## Pending requests
 
-| Who | Start | Duration |
-| --- | ----- | -------- |
-| [Amy](https://github.com/akrause2014) | 09:00 BST 26 July | 24hrs |
+| Who | Cloud | Start | Duration |
+| --- | ----- | ----- | -------- |
+| [Amy](https://github.com/akrause2014) | any | 09:00 BST 26 July | 24hrs |
