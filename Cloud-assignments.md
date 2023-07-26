@@ -12,5 +12,5 @@
 | Who | Cloud | Start | Duration |
 | --- | ----- | ----- | -------- |
 | [Amy](https://github.com/akrause2014) | any | 09:00 BST 26 July | 24hrs |
-[ [Zarquan](https://github.com/Zarquan) | any | 18:00 BST 26 July | - |
+| [Zarquan](https://github.com/Zarquan) | any | 18:00 BST 26 July | - |
 
