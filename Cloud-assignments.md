@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | - | - | - |
+| red   | [Stelios](https://github.com/Zarquan) | 08:00 29 July | - |
 | green | **LIVE**   | - | All good |
 | blue  | [Zarquan](https://github.com/Zarquan) | 08:00 28 July  | Un-deletable Manila shares ([#1198](https://github.com/wfau/gaia-dmp/issues/1198)) |
 
