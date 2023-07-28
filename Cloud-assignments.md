@@ -1,5 +1,5 @@
 # Openstack cloud assignments
-## Current use
+## Current allocation
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
