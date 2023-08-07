@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | -  | - | - |
+| red   | Stelios  | 09:00, Aug 8 2023 | Un-deletable Manila shares ([#1198](https://github.com/wfau/gaia-dmp/issues/1198)) |
 | green | **LIVE**   | - | All good |
 | blue  | - | -  | Un-deletable Manila shares ([#1198](https://github.com/wfau/gaia-dmp/issues/1198)) |
 
