@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | [Stelios](https://github.com/stvoutsin) | 08:00 01 August | - |
+| red   | -  | - | - |
 | green | **LIVE**   | - | All good |
 | blue  | - | -  | Un-deletable Manila shares ([#1198](https://github.com/wfau/gaia-dmp/issues/1198)) |
 
