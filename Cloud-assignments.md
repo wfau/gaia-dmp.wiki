@@ -13,4 +13,4 @@
 | --------------------------------------- | ----- | ----- | -------- |
 | [Amy](https://github.com/akrause2014)   | -     | -     | -        |
 | [Stelios](https://github.com/stvoutsin) | -     | -     | -        |
-| [Zarquan](https://github.com/Zarquan)   | -     | -     | -        |
+| [Zarquan](https://github.com/Zarquan)   | -     | 19:00, 7th Aug | 12hr    |
