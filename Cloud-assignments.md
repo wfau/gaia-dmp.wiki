@@ -5,7 +5,7 @@
 | ----- | ---------- | ----- | -------- |
 | red   | -  | - | All good |
 | green | **LIVE**   | - | All good |
-| blue  | [Zarquan](https://github.com/Zarquan) | 08:00, Aug 8 | All good |
+| blue  | - | - | All good |
 
 ## Pending requests
 
@@ -13,4 +13,4 @@
 | --------------------------------------- | ----- | ----- | -------- |
 | [Amy](https://github.com/akrause2014)   | -     | -     | -        |
 | [Stelios](https://github.com/stvoutsin) | -     | -     | -        |
-| [Zarquan](https://github.com/Zarquan)   | -     | -     | -        |
+| [Zarquan](https://github.com/Zarquan)   | blue  | 20:00 8 Aug | 12H |
