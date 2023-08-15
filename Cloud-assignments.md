@@ -5,7 +5,7 @@
 | ----- | ---------- | ----- | -------- |
 | red   | [Amy](https://github.com/akrause2014) | 8:00 BST Mon 28th | All good |
 | green | **LIVE**   | - | All good |
-| blue  | [Zarquan](https://github.com/Zarquan) | 8:00 Mon 14th | All good |
+| blue  | [Zarquan](https://github.com/Zarquan) | 8:00 BST Mon 28th | All good |
 
 ## Pending requests
 
