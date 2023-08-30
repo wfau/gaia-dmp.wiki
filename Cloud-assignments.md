@@ -5,7 +5,7 @@
 | ----- | ---------- | ----- | -------- |
 | red   | [Amy](https://github.com/akrause2014) | 8:00 BST Mon 28th | All good |
 | green | **LIVE**   | - | All good |
-| blue  | [stvoutsin](https://github.com/stvoutsin) | 8:00 BST Tue 30th | All good |
+| blue  | [stvoutsin](https://github.com/stvoutsin) | 8:00 BST Wed 31st | All good |
 
 ## Pending requests
 
