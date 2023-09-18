@@ -5,7 +5,7 @@
 | ----- | ---------- | ----- | -------- |
 | red   | [Amy](https://github.com/akrause2014) | 8:00 BST Mon 28th | All good |
 | green | **LIVE**   | - | All good |
-| blue  | Stelios | 08:00 BST Tue 11th | All good |
+| blue  | - | - | All good |
 
 ## Pending requests
 
