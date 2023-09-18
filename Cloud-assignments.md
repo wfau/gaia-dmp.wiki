@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | [Amy](https://github.com/akrause2014) | 8:00 BST Mon 28th | All good |
+| red   | [Zarquan](https://github.com/Zarquan) | Sun 24th sept| All good |
 | green | **LIVE**   | - | All good |
 | blue  | - | - | All good |
 
