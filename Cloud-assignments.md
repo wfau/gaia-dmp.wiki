@@ -4,8 +4,8 @@
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
 | red   | [Zarquan](https://github.com/Zarquan) | Sun 24th sept| All good |
-| green | **LIVE**   | - | All good |
-| blue  | - | - | All good |
+| green |  -  | - | All good |
+| blue  | **LIVE** | - | All good |
 
 ## Pending requests
 
