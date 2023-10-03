@@ -4,7 +4,7 @@
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
 | red   | [Zarquan](https://github.com/Zarquan) | Sun 24th sept| All good |
-| green |  -  | - | All good |
+| green | [Amy](https://github.com/akrause2014) | Wed 4th Oct 12:00 | All good |
 | blue  | **LIVE** | - | All good |
 
 ## Pending requests
