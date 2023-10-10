@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | [Zarquan](https://github.com/Zarquan) | Mon 9th Oct 08:00 | All good |
+| red   | available |  | All good |
 | green | [Amy](https://github.com/akrause2014) | Wed 4th Oct 12:00 | All good |
 | blue  | **LIVE** | - | All good |
 
