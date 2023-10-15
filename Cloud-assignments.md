@@ -3,8 +3,8 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | available |  | All good |
-| green | [Amy](https://github.com/akrause2014) | Thursday 12th Oct 18:00 | All good |
+| red   | [Zarquan](https://github.com/Zarquan) | Tuesday 17th Oct 18:00 | Stress test |
+| green | [Zarquan](https://github.com/Zarquan) | Tuesday 17th Oct 18:00 | Stress test |
 | blue  | **LIVE** | - | All good |
 
 ## Pending requests
