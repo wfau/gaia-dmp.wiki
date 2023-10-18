@@ -3,8 +3,8 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | [Zarquan](https://github.com/Zarquan) | Tuesday 17th Oct 18:00 | Stress test |
-| green | [Zarquan](https://github.com/Zarquan) | Tuesday 17th Oct 18:00 | Stress test |
+| red   | [Zarquan](https://github.com/Zarquan) | 20:00 - 08:00 | Stress test |
+| green | [Zarquan](https://github.com/Zarquan) | 20:00 - 08:00 | Stress test |
 | blue  | **LIVE** | - | All good |
 
 ## Pending requests
