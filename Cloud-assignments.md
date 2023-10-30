@@ -3,9 +3,9 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | [Zarquan](https://github.com/Zarquan) | 20:00 - 08:00 | Stress test |
-| green | [Zarquan](https://github.com/Zarquan) | 20:00 - 08:00 | Stress test |
-| blue  | **LIVE** | - | All good |
+| red   | free | - | All good |
+| green | **LIVE** | - | All good |
+| blue  | free | - | All good |
 
 ## Pending requests
 
