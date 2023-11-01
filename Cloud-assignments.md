@@ -5,7 +5,7 @@
 | ----- | ---------- | ----- | -------- |
 | red   | free | - | All good |
 | green | **LIVE** | - | All good |
-| blue  | [Zarquan](https://github.com/Zarquan) | 08:00 31st Oct | All good |
+| blue  | [Zarquan](https://github.com/Zarquan) | 08:00 2nd Oct | All good |
 
 ## Pending requests
 
