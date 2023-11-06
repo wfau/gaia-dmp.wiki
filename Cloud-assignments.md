@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | Stelios | 09 Nov 7th | All good |
+| red   | Stelios | 09:00 am Nov 7th | All good |
 | green | **LIVE** | - | All good |
 | blue  | free | - | All good |
 
