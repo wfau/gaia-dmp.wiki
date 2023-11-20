@@ -5,7 +5,7 @@
 | ----- | ---------- | ----- | -------- |
 | red   | Stelios | 09:00 am Nov 14th | All good |
 | green | **LIVE** | - | All good |
-| blue  | free | - | All good |
+| blue  | Amy | 14:00 21 Nov | All good |
 
 ## Pending requests
 
