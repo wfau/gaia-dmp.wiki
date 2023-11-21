@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | Stelios | 09:00 am Nov 14th | All good |
+| red   | Stelios | 09:00 am Nov 22nd | All good |
 | green | **LIVE** | - | All good |
 | blue  | Amy | 14:00 21 Nov | All good |
 
