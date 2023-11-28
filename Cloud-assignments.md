@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | Stelios | 09:00 am Nov 29 | All good |
+| red   | Stelios | - | All good |
 | green | **LIVE** | - | All good |
 | blue  | Zarquan | 1st Dec | All good |
 
