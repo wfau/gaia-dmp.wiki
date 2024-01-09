@@ -5,7 +5,7 @@
 | ----- | ---------- | ----- | -------- |
 | red   | Stelios | - | All good |
 | green | **LIVE** | - | All good |
-| blue  | Zarquan | 8th Jan | All good |
+| blue  | Zarquan | 15th Jan | All good |
 
 ## Pending requests
 
