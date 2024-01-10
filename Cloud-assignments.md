@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | Zarquan | 11thJan | All good |
+| red   | Zarquan | 11th Jan | All good |
 | green | **LIVE** | - | All good |
 | blue  | Zarquan | 15th Jan | All good |
 
