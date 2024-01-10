@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | Stelios | - | All good |
+| red   | Zarquan | 11thJan | All good |
 | green | **LIVE** | - | All good |
 | blue  | Zarquan | 15th Jan | All good |
 
