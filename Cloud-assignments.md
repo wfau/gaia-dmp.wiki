@@ -5,7 +5,7 @@
 | ----- | ---------- | ----- | -------- |
 | red   | stvoutsin | 5th Feb | All good |
 | green | **LIVE** | - | All good |
-| blue  | Zarquan | 15th Jan | All good |
+| blue  | Zarquan | 10th Feb | All good |
 
 ## Pending requests
 
