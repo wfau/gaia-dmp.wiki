@@ -3,9 +3,9 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | Zarquan | 10th Feb | All good |
+| red   | Zarquan | 16th Feb | All good |
 | green | **LIVE** | - | All good |
-| blue  | Zarquan | 10th Feb | All good |
+| blue  | Malcolm | 16th Feb | All good |
 
 ## Pending requests
 
@@ -14,3 +14,4 @@
 | [Amy](https://github.com/akrause2014)   | -     | -     | -        |
 | [Stelios](https://github.com/stvoutsin) | -     | -     | -        |
 | [Zarquan](https://github.com/Zarquan)   | -     | -     | -        |
+| [Malcolm](https://github.com/millingw)  | -     | -     | -        |
