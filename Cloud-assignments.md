@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | Zarquan | 16th Feb | All good |
+| red   |            |       |          |
 | green | **LIVE** | - | All good |
 | blue  | Malcolm | 16th Feb | All good |
 
