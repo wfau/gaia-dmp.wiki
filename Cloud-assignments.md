@@ -3,7 +3,7 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   |            |       |          |
+| red   | Stelios | 17th Feb | All good |
 | green | **LIVE** | - | All good |
 | blue  | Malcolm | 16th Feb | All good |
 
