@@ -3,9 +3,9 @@
 
 | Cloud | Assignment | Until | Status   |
 | ----- | ---------- | ----- | -------- |
-| red   | Stelios | 29th Feb | All good |
+| red   | - | - | All good |
 | green | **LIVE** | - | All good |
-| blue  | Zarquan | 22nd Feb | All good |
+| blue  | Stelios | 14nd Mar | All good |
 
 ## Pending requests
 
